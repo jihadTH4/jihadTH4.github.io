@@ -3,22 +3,183 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Daftari - دفتري</title>
+<title>دفتري - Daftari</title>
+<meta name="description" content="دفتري: تطبيق مجاني لإدارة الديون والمصاريف وسجل الماء، يعمل على الهاتف والحاسوب، وبياناتك مشفرة ومحفوظة على جهازك.">
+<meta property="og:title" content="دفتري - Daftari">
+<meta property="og:description" content="تطبيق مجاني لإدارة الديون والمصاريف وسجل الماء، لأندرويد وويندوز.">
+<meta property="og:image" content="https://jihadth4.github.io/icon-512.png">
+<meta name="theme-color" content="#100e1b">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
-body{font-family:system-ui,"Segoe UI",Tahoma,sans-serif;background:#14171c;color:#e6e8eb;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.8}
-h1{margin-bottom:4px}a{color:#7cc4ff}.en{direction:ltr;text-align:left;border-top:1px solid #2a2f37;margin-top:32px;padding-top:16px;color:#b8bec7}
+:root{
+  --bg:#f5f3fb;--bg2:#ece7f8;--card:#ffffff;--text:#1d1830;--muted:#6b6485;--line:#e3ddf2;
+  --accent:#e9a020;--accent-text:#1d1830;--win:#3a6fd8;--win-text:#fff;--ok:#1e9e6e;
+  --shadow:0 18px 50px rgba(58,42,122,.12),0 2px 6px rgba(58,42,122,.06);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#100e1b;--bg2:#17132a;--card:#1b1730;--text:#eeeaf8;--muted:#a69fc0;--line:#2c2648;
+    --accent:#f5b544;--accent-text:#1a1426;--win:#4c84f0;--win-text:#fff;--ok:#4fd6a0;
+    --shadow:0 18px 50px rgba(0,0,0,.45);
+  }
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{
+  font-family:system-ui,"Segoe UI",Tahoma,"Noto Sans Arabic",sans-serif;
+  background:radial-gradient(1200px 600px at 50% -200px,var(--bg2),var(--bg));
+  color:var(--text);min-height:100vh;line-height:1.7;
+  display:flex;flex-direction:column;align-items:center;padding:48px 16px 24px;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);
+  width:100%;max-width:440px;padding:36px 28px 28px;text-align:center;
+}
+.logo{width:104px;height:104px;border-radius:24px;display:block;margin:0 auto 16px;box-shadow:0 10px 30px rgba(90,47,116,.35)}
+h1{font-size:32px;margin:0;letter-spacing:.5px}
+.latin{color:var(--muted);font-size:14px;direction:ltr;margin-top:-2px}
+.desc{color:var(--muted);margin:14px 0 22px;font-size:15.5px}
+.ver{display:inline-flex;gap:8px;align-items:center;font-size:13px;color:var(--muted);
+  background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:4px 12px;margin-bottom:20px}
+.ver b{color:var(--text);font-weight:600;direction:ltr}
+.btn{
+  display:flex;align-items:center;justify-content:center;gap:10px;width:100%;
+  text-decoration:none;font-weight:700;font-size:17px;border-radius:14px;padding:15px 18px;
+  transition:transform .12s ease,filter .12s ease;
+}
+.btn:hover{filter:brightness(1.06);transform:translateY(-1px)}
+.btn:active{transform:translateY(0)}
+.btn:focus-visible{outline:3px solid var(--text);outline-offset:3px}
+.btn svg{width:22px;height:22px;flex:none}
+.android{background:var(--accent);color:var(--accent-text)}
+.windows{background:var(--win);color:var(--win-text);margin-top:12px}
+.count{font-size:13px;color:var(--muted);margin-top:6px;min-height:20px}
+.count svg{width:14px;height:14px;vertical-align:-2px;margin-inline-start:4px}
+.feats{list-style:none;padding:0;margin:24px 0 4px;text-align:right;display:grid;gap:10px}
+.feats li{display:flex;gap:10px;align-items:flex-start;font-size:14.5px}
+.feats svg{width:18px;height:18px;flex:none;color:var(--ok);margin-top:4px}
+details{margin-top:18px;text-align:right;border:1px solid var(--line);border-radius:14px;padding:4px 14px;background:var(--bg)}
+details+details{margin-top:10px}
+summary{cursor:pointer;font-weight:600;padding:8px 0;font-size:14.5px}
+details ol{margin:4px 0 12px;padding-inline-start:20px;font-size:14px;color:var(--muted)}
+details code{direction:ltr;unicode-bidi:embed;font-size:12px;word-break:break-all;color:var(--text)}
+.links{margin-top:18px;font-size:14px}
+.links a{color:var(--muted)}
+footer{margin-top:28px;text-align:center;font-size:14px;color:var(--muted);max-width:440px}
+footer .by{color:var(--text);font-weight:600}
+footer .co{font-size:13px;margin-top:4px}
 </style>
 </head>
 <body>
-<h1>دفتري (Daftari)</h1>
-<p>تطبيق شخصي لإدارة الديون وسجل الماء والمصاريف الشخصية، يعمل على الحاسوب (Windows) والهاتف (Android).</p>
-<p>البيانات محفوظة على جهاز المستخدم ومشفرة. ميزة المزامنة الاختيارية عبر Google Drive تحفظ نسخة <strong>مشفرة</strong> من البيانات في مجلد التطبيق المخفي داخل حساب Google Drive الخاص بالمستخدم نفسه، ولا تمر بأي خادم آخر.</p>
-<p><a href="privacy.html">سياسة الخصوصية</a> · <a href="terms.html">شروط الاستخدام</a></p>
-<div class="en">
-<h2>Daftari</h2>
-<p>A personal app for tracking debts, water usage and personal expenses, for Windows and Android.</p>
-<p>Data is stored encrypted on the user's own devices. Optional Google Drive sync stores an <strong>encrypted</strong> copy in the hidden app-data folder of the user's own Google Drive. No other server is involved.</p>
-<p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p>
-</div>
+<main class="card">
+  <img class="logo" src="icon.svg" alt="شعار دفتري" width="104" height="104">
+  <h1>دفتري</h1>
+  <div class="latin">Daftari</div>
+  <p class="desc">تطبيق مجاني لإدارة الديون والمصاريف وسجل الماء في مكان واحد، يعمل على الهاتف والحاسوب، وبياناتك مشفرة ومحفوظة على جهازك.</p>
+
+  <div class="ver" id="ver" hidden>الإصدار <b id="vnum"></b><span id="vdate"></span></div>
+
+  <a class="btn android" id="dl-apk" href="https://github.com/jihadTH4/jihadTH4.github.io/releases/latest/download/Daftari.apk">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+    تنزيل لأندرويد
+  </a>
+  <div class="count" id="c-apk"></div>
+
+  <a class="btn windows" id="dl-win" href="https://github.com/jihadTH4/jihadTH4.github.io/releases/latest/download/Daftari-windows.zip">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+    تنزيل لويندوز
+  </a>
+  <div class="count" id="c-win"></div>
+
+  <ul class="feats">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>دفتر الديون: مشترياتك ودفعاتك لدى كل تاجر، مع كشف حساب ورصيد واضح.</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>مصاريفي: الراتب والمصاريف اليومية والميزانيات والتقارير.</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>سجل الماء: تسجيل الماء ومتابعة حساباته.</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>مزامنة بين الهاتف والحاسوب برمز QR أو عبر Google Drive، مشفرة بكلمة مرورك، وتصدير إلى Excel.</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>بلا إعلانات، وبلا حسابات، ولا يجمع أي بيانات.</li>
+  </ul>
+
+  <details>
+    <summary>طريقة التثبيت على أندرويد</summary>
+    <ol>
+      <li>اضغط «تنزيل لأندرويد» ثم افتح الملف <code>Daftari.apk</code>.</li>
+      <li>إذا طلب الهاتف ذلك، اسمح للمتصفح أو مدير الملفات بـ «تثبيت التطبيقات غير المعروفة».</li>
+      <li>إذا ظهر تنبيه Play Protect، اختر «مزيد من التفاصيل» ثم «التثبيت على أي حال».</li>
+      <li>للتحديث لاحقاً: نزّل الإصدار الجديد وثبّته فوق القديم، وتبقى بياناتك كما هي.</li>
+    </ol>
+  </details>
+  <details>
+    <summary>طريقة التثبيت على ويندوز</summary>
+    <ol>
+      <li>اضغط «تنزيل لويندوز» ثم فك ضغط الملف في مجلد دائم (مثل المستندات).</li>
+      <li>شغّل <code>Daftari.exe</code>. إذا ظهرت رسالة «Windows protected your PC» اختر «More info» ثم «Run anyway».</li>
+      <li>يحتاج التطبيق متصفح Microsoft Edge، وهو موجود مسبقاً في ويندوز 10 و11.</li>
+      <li>للتحديث لاحقاً: استبدل <code>Daftari.exe</code> بالنسخة الجديدة، وتبقى بياناتك كما هي.</li>
+    </ol>
+  </details>
+  <details id="sums" hidden>
+    <summary>التحقق من سلامة الملفات (SHA-256)</summary>
+    <ol id="sumlist"></ol>
+  </details>
+
+  <div class="links"><a href="privacy.html">سياسة الخصوصية</a> · <a href="terms.html">شروط الاستخدام</a></div>
+</main>
+
+<footer>
+  <div class="by">تصميم وبرمجة/ جهاد زياد الثوابته</div>
+  <div class="co">بمساهمة كبيرة من Claude (Anthropic) في التصميم والبرمجة</div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+  var REPO = 'jihadTH4/jihadTH4.github.io';
+  var fmt = function (n) { try { return n.toLocaleString('ar'); } catch (e) { return String(n); } };
+  var dl = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>';
+
+  // version.json: الإصدار الحالي وتاريخه، وبصمات الملفات إن وُجدت
+  fetch('version.json?t=' + Date.now(), { cache: 'no-store' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (v) {
+      if (!v || !v.version) return;
+      document.getElementById('vnum').textContent = v.version;
+      if (v.date) document.getElementById('vdate').textContent = ' · ' + v.date;
+      document.getElementById('ver').hidden = false;
+      if (v.sha256) {
+        var ol = document.getElementById('sumlist');
+        Object.keys(v.sha256).forEach(function (name) {
+          var li = document.createElement('li');
+          li.textContent = name + ': ';
+          var c = document.createElement('code');
+          c.textContent = v.sha256[name];
+          li.appendChild(c);
+          ol.appendChild(li);
+        });
+        if (ol.children.length) document.getElementById('sums').hidden = false;
+      }
+    })
+    .catch(function () {});
+
+  // عدد التنزيلات من GitHub Releases (مجموع كل الإصدارات). يختفي إذا تعذر الجلب.
+  fetch('https://api.github.com/repos/' + REPO + '/releases?per_page=100')
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (rels) {
+      if (!Array.isArray(rels)) return;
+      var apk = 0, win = 0;
+      rels.forEach(function (rel) {
+        (rel.assets || []).forEach(function (a) {
+          var n = (a.name || '').toLowerCase();
+          if (n.slice(-4) === '.apk') apk += a.download_count || 0;
+          else if (n.indexOf('windows') >= 0 && n.slice(-4) === '.zip') win += a.download_count || 0;
+        });
+      });
+      if (apk) document.getElementById('c-apk').innerHTML = dl + ' ' + fmt(apk) + ' تنزيل';
+      if (win) document.getElementById('c-win').innerHTML = dl + ' ' + fmt(win) + ' تنزيل';
+    })
+    .catch(function () {});
+})();
+</script>
 </body>
 </html>
