@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مدفع الأحجار - لعبة أندرويد مجانية</title>
+<meta name="description" content="مدفع الأحجار: لعبة أندرويد مجانية بالعربية. حطّم الكرات المرقمة قبل أن تصل إلى مدفعك، مع 8 مدافع و5 خرائط وزعيم كل 5 مراحل.">
+<meta property="og:title" content="مدفع الأحجار">
+<meta property="og:description" content="حطّم الكرات المرقمة قبل أن تصل إلى مدفعك. لعبة عربية مجانية لأندرويد.">
+<meta property="og:image" content="https://jihadth4.github.io/cannon/icon-512.png">
+<meta name="theme-color" content="#0e1430">
+<link rel="icon" href="icon-192.png" type="image/png">
+<style>
+/* VOICE: night fairground arcade, confident and clear
+   IDEA: the game's own night sky as the page, with the download as the big cannon button
+   PICTURE: the app icon large over a starfield with drifting numbered balls
+   COLOUR and TYPE: indigo night, orange call to action, gold coins; system Arabic fonts
+   LAYOUT: one centred column: hero card, features, install steps, release notes */
+:root{--bg:#0a0f2b;--bg2:#1a1d4d;--card:#141938;--line:#2a3166;--ink:#f3f4ff;--mut:#a3abd6;--acc:#ff7a2a;--gold:#ffc83d;--good:#7ee2b0}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{font:16px/1.7 system-ui,"Segoe UI",Tahoma,"Noto Sans Arabic",sans-serif;color:var(--ink);min-height:100vh;
+  background:radial-gradient(900px 500px at 70% -120px,#3a2a7a66,transparent),linear-gradient(180deg,var(--bg),var(--bg2) 60%,#2d2160);
+  display:flex;flex-direction:column;align-items:center;padding:40px 16px 24px;overflow-x:clip}
+.sky{position:fixed;inset:0;pointer-events:none;z-index:0}
+.sky i{position:absolute;border-radius:50%;opacity:.85;animation:float 9s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-18px)}}
+@media(prefers-reduced-motion:reduce){.sky i{animation:none}}
+main{position:relative;z-index:1;width:100%;max-width:480px}
+.card{background:#141938e6;border:1px solid var(--line);border-radius:26px;padding:32px 24px 24px;text-align:center;box-shadow:0 20px 60px #0008;backdrop-filter:blur(6px)}
+.logo{width:116px;height:116px;border-radius:26px;display:block;margin:0 auto 14px;box-shadow:0 14px 40px #ff7a2a33}
+h1{font-size:36px;line-height:1.1;margin:0;font-weight:900}
+.desc{color:var(--mut);margin:12px 0 18px}
+.ver{display:inline-flex;gap:8px;font-size:13px;color:var(--mut);background:#0d1130;border:1px solid var(--line);border-radius:999px;padding:3px 12px;margin-bottom:18px}
+.ver b{color:var(--ink);direction:ltr}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:58px;border-radius:16px;text-decoration:none;
+  background:linear-gradient(180deg,#ffa54d,#ff6a1f);color:#200d00;font-weight:900;font-size:19px;box-shadow:0 6px 0 #a33c05;transition:transform .12s}
+.btn:active{transform:translateY(3px);box-shadow:0 3px 0 #a33c05}
+.btn:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn svg{width:24px;height:24px}
+.small{font-size:13px;color:var(--mut);margin-top:12px}
+section{background:#141938cc;border:1px solid var(--line);border-radius:22px;padding:22px;margin-top:16px}
+h2{font-size:20px;margin:0 0 12px;font-weight:900}
+.feats{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.feats li{display:flex;gap:10px;align-items:flex-start}
+.feats svg{width:20px;height:20px;flex:none;margin-top:4px;color:var(--gold)}
+ol{margin:0;padding-inline-start:22px}ol li{margin:6px 0}
+.note{border-top:1px solid var(--line);padding-top:10px;margin-top:10px}.note:first-of-type{border:0;padding-top:0;margin-top:0}
+.note .h{display:flex;justify-content:space-between;gap:8px}.note .h span{color:var(--mut);font-size:13px;direction:ltr}
+.note ul{margin:4px 0 0;padding-inline-start:20px;color:#d5d9f5;font-size:15px}
+code{font-size:12px;direction:ltr;display:block;overflow-wrap:anywhere;background:#0d1130;border:1px solid var(--line);border-radius:10px;padding:8px;margin-top:6px;color:var(--mut)}
+footer{position:relative;z-index:1;color:var(--mut);font-size:13px;text-align:center;margin-top:24px;max-width:480px}
+footer a{color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="sky" aria-hidden="true">
+  <i style="width:46px;height:46px;top:12%;left:8%;background:radial-gradient(circle at 35% 30%,#ff9aa8,#ff4d6d 55%,#9e1430)"></i>
+  <i style="width:30px;height:30px;top:30%;right:6%;background:radial-gradient(circle at 35% 30%,#a5f3fc,#14c4dc 55%,#0a6371);animation-delay:-3s"></i>
+  <i style="width:22px;height:22px;top:62%;left:4%;background:radial-gradient(circle at 35% 30%,#ffd88a,#ffab1f 55%,#9c5a00);animation-delay:-6s"></i>
+  <i style="width:38px;height:38px;top:78%;right:9%;background:radial-gradient(circle at 35% 30%,#d7b8ff,#9b5cff 55%,#4a1f9e);animation-delay:-2s"></i>
+</div>
+<main>
+  <div class="card">
+    <img class="logo" src="icon-512.png" alt="أيقونة مدفع الأحجار" width="116" height="116">
+    <h1>مدفع الأحجار</h1>
+    <p class="desc">حطّم الكرات المرقمة قبل أن تصل إلى مدفعك. كل ضربة تُصغّرها، وعند الصفر تنقسم إلى كرتين أصغر.</p>
+    <div class="ver">الإصدار <b id="ver">1.0.0</b></div>
+    <a class="btn" href="MadfaAlAhjar.apk" download>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+      تنزيل لأندرويد
+    </a>
+    <p class="small">مجانية بالكامل، بلا إعلانات ولا حساب، وتعمل دون إنترنت. يتطلب أندرويد 7 فأحدث.</p>
+  </div>
+
+  <section>
+    <h2>في اللعبة</h2>
+    <ul class="feats">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>8 مدافع بقدرات مختلفة: سبطانتان، طلقات خارقة، درع، مغناطيس للعملات.</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>5 خرائط، لكل منها أشكالها وموسيقاها: كرات، صخور، أشكال نيون، أحجار كريمة، قناديل بحر.</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>زعيم ضخم كل 5 مراحل، وصعوبة تتصاعد بانتظام.</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>قدرات تسقط أثناء اللعب: مدفع ثلاثي، تجميد، إطلاق فائق، قوة مضاعفة.</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>مكافأة يومية ومهام وسلاسل ضرب تضاعف عملاتك.</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>تتحدث من داخلها بضغطة زر، دون إعادة تثبيت ودون أن يضيع تقدمك.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>طريقة التثبيت</h2>
+    <ol>
+      <li>اضغط «تنزيل لأندرويد» وافتح الملف بعد اكتمال التنزيل.</li>
+      <li>إذا طلب الهاتف السماح بالتثبيت من هذا المصدر، فعّله ثم ارجع.</li>
+      <li>قد يظهر تنبيه Play Protect لأن اللعبة ليست من المتجر: اختر «التثبيت على أي حال».</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>ما الجديد</h2>
+    <div id="notes"><p class="small">تُحمَّل ملاحظات الإصدار...</p></div>
+  </section>
+
+  <section>
+    <h2>للتحقق من سلامة الملف</h2>
+    <p class="small" style="margin:0">بصمة SHA-256 لملف التطبيق:</p>
+    <code id="apksha">—</code>
+    <p class="small" style="margin:10px 0 0">بصمة شهادة التوقيع (تبقى ثابتة في كل الإصدارات):</p>
+    <code>F9:C4:3A:21:8E:99:47:96:E5:20:1B:C8:83:91:2D:09:5A:5D:01:79:0B:65:F3:07:07:EB:62:F3:43:8F:22:5D</code>
+  </section>
+</main>
+<footer>
+  <p>اللعبة لا تجمع أي بيانات. تقدمك محفوظ على هاتفك فقط، وفحص التحديثات يقرأ ملف الإصدار من هذا الموقع دون إرسال أي شيء.</p>
+  <p>تصميم وبرمجة/ جهاد زياد الثوابته، بمساهمة كبيرة من Claude (Anthropic). · <a href="../">تطبيق دفتري</a></p>
+</footer>
+<script>
+{
+  const notes = document.getElementById('notes');
+  fetch('version.json?t=' + Date.now()).then(r => r.json()).then(m => {
+    if (m.content && typeof m.content.version === 'string') document.getElementById('ver').textContent = m.content.version;
+    if (m.shell && typeof m.shell.sha256 === 'string') document.getElementById('apksha').textContent = m.shell.sha256;
+    notes.textContent = '';
+    for (const n of (Array.isArray(m.notes) ? m.notes : []).slice(0, 5)) {
+      const box = document.createElement('div'); box.className = 'note';
+      const h = document.createElement('div'); h.className = 'h';
+      const b = document.createElement('b'); b.textContent = 'الإصدار ' + n.version;
+      const d = document.createElement('span'); d.textContent = n.date || '';
+      h.append(b, d);
+      const ul = document.createElement('ul');
+      for (const it of (Array.isArray(n.items) ? n.items : [])) { const li = document.createElement('li'); li.textContent = it; ul.append(li); }
+      box.append(h, ul); notes.append(box);
+    }
+  }).catch(() => { notes.innerHTML = '<p class="small">تعذّر تحميل الملاحظات.</p>'; });
+}
+</script>
+</body>
+</html>
