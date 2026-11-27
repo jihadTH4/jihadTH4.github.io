@@ -1,20 +1,20 @@
 {
-  "version": "1.4.0",
+  "version": "1.4.1",
   "date": "2026-11-27",
-  "notes": "التحديث من داخل التطبيق: زر «تحديث» ينزّل الإصدار الجديد ويتحقق منه ويثبّته.",
+  "notes": "صفحة مستقلة لسجل حركات الماء مع بحث وطيّ لكل شهر، ونسخ احتياطية قابلة للبحث والطيّ، وإعدادات أكثر تنظيماً على الكمبيوتر، وإغلاق النسخة القديمة تلقائياً عند فتح الجديدة. ومن الآن تصل التحديثات القادمة دون أي رفع يدوي.",
   "windows": {
-    "url": "https://github.com/jihadTH4/jihadTH4.github.io/releases/download/daftari-v1.4.0/Daftari-windows.zip",
-    "sha256": "47a23615d604e5ee658d88974556e227bb32cf4b62138419d4eea719eb0414f8",
-    "size": 3730247
+    "url": "https://github.com/jihadTH4/jihadTH4.github.io/releases/download/daftari-v1.4.1/Daftari-windows.zip",
+    "sha256": "6940f378a34cc927b4758bee0e612a8cb79e2f5fb3d4832af4f26dc7d58da52d",
+    "size": 3738122
   },
   "android": {
-    "url": "https://github.com/jihadTH4/jihadTH4.github.io/releases/download/daftari-v1.4.0/Daftari.apk",
-    "sha256": "099334bc27e3d60f0322ded69ce590915737abc687082b3e474c880aad8fc299",
-    "size": 15858285,
-    "versionCode": 8
+    "url": "https://github.com/jihadTH4/jihadTH4.github.io/releases/download/daftari-v1.4.1/Daftari.apk",
+    "sha256": "e112b4200d74f5784089b0ce97fcd69a581b54813dbfa653e9dd876ab6cd491b",
+    "size": 15866543,
+    "versionCode": 10
   },
   "sha256": {
-    "Daftari.apk": "099334bc27e3d60f0322ded69ce590915737abc687082b3e474c880aad8fc299",
-    "Daftari-windows.zip": "47a23615d604e5ee658d88974556e227bb32cf4b62138419d4eea719eb0414f8"
+    "Daftari.apk": "e112b4200d74f5784089b0ce97fcd69a581b54813dbfa653e9dd876ab6cd491b",
+    "Daftari-windows.zip": "6940f378a34cc927b4758bee0e612a8cb79e2f5fb3d4832af4f26dc7d58da52d"
   }
 }
