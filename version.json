@@ -1,20 +1,20 @@
 {
-  "version": "1.4.1",
+  "version": "1.5.0",
   "date": "2026-11-27",
-  "notes": "صفحة مستقلة لسجل حركات الماء مع بحث وطيّ لكل شهر، ونسخ احتياطية قابلة للبحث والطيّ، وإعدادات أكثر تنظيماً على الكمبيوتر، وإغلاق النسخة القديمة تلقائياً عند فتح الجديدة. ومن الآن تصل التحديثات القادمة دون أي رفع يدوي.",
+  "notes": "أصبح دفتري مرناً: اختر الأقسام التي تحتاجها وأخفِ الباقي دون أن تُحذف بياناته، وقسم جديد لفواتير الكهرباء (السحب الأسبوعي عند الموزّع × سعر الكيلو، والدفعات بالمحفظة أو بنك فلسطين، مع خيار تسجيلها في مصاريفي)، وسجلات خاصة بك لأي شيء يُحسب بالكمية والسعر.",
   "windows": {
-    "url": "https://github.com/jihadTH4/jihadTH4.github.io/releases/download/daftari-v1.4.1/Daftari-windows.zip",
-    "sha256": "6940f378a34cc927b4758bee0e612a8cb79e2f5fb3d4832af4f26dc7d58da52d",
-    "size": 3738122
+    "url": "https://jihadth4.github.io/daftari/1.5.0/Daftari-windows.zip",
+    "sha256": "4af9cac81fb4833aec1a8d0e916af6b8873c2b24d6a5204ff2d5697ca1638c79",
+    "size": 3789492
   },
   "android": {
-    "url": "https://github.com/jihadTH4/jihadTH4.github.io/releases/download/daftari-v1.4.1/Daftari.apk",
-    "sha256": "e112b4200d74f5784089b0ce97fcd69a581b54813dbfa653e9dd876ab6cd491b",
-    "size": 15866543,
-    "versionCode": 10
+    "url": "https://jihadth4.github.io/daftari/1.5.0/Daftari.apk",
+    "sha256": "d0f3876e7046598de0fc303a57e34da4e15cde31aa9eed477a1392198a4e0ea3",
+    "size": 16112370,
+    "versionCode": 12
   },
   "sha256": {
-    "Daftari.apk": "e112b4200d74f5784089b0ce97fcd69a581b54813dbfa653e9dd876ab6cd491b",
-    "Daftari-windows.zip": "6940f378a34cc927b4758bee0e612a8cb79e2f5fb3d4832af4f26dc7d58da52d"
+    "Daftari.apk": "d0f3876e7046598de0fc303a57e34da4e15cde31aa9eed477a1392198a4e0ea3",
+    "Daftari-windows.zip": "4af9cac81fb4833aec1a8d0e916af6b8873c2b24d6a5204ff2d5697ca1638c79"
   }
 }
