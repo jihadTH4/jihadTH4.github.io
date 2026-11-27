@@ -3,12 +3,12 @@
   "date": "2026-11-27",
   "notes": "التحديث من داخل التطبيق: زر «تحديث» ينزّل الإصدار الجديد ويتحقق منه ويثبّته.",
   "windows": {
-    "url": "https://github.com/jihadTH4/jihadTH4.github.io/releases/download/v1.4.0/Daftari-windows.zip",
+    "url": "https://github.com/jihadTH4/jihadTH4.github.io/releases/download/daftari-v1.4.0/Daftari-windows.zip",
     "sha256": "47a23615d604e5ee658d88974556e227bb32cf4b62138419d4eea719eb0414f8",
     "size": 3730247
   },
   "android": {
-    "url": "https://github.com/jihadTH4/jihadTH4.github.io/releases/download/v1.4.0/Daftari.apk",
+    "url": "https://github.com/jihadTH4/jihadTH4.github.io/releases/download/daftari-v1.4.0/Daftari.apk",
     "sha256": "099334bc27e3d60f0322ded69ce590915737abc687082b3e474c880aad8fc299",
     "size": 15858285,
     "versionCode": 8

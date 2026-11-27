@@ -147,6 +147,11 @@ footer .co{font-size:13px;margin-top:4px}
       document.getElementById('vnum').textContent = v.version;
       if (v.date) document.getElementById('vdate').textContent = ' · ' + v.date;
       document.getElementById('ver').hidden = false;
+      // download this exact release (not "latest", which another app in the
+      // same repository could take over)
+      var pre = 'https://github.com/' + REPO + '/releases/download/';
+      if (v.android && typeof v.android.url === 'string' && v.android.url.indexOf(pre) === 0) document.getElementById('dl-apk').href = v.android.url;
+      if (v.windows && typeof v.windows.url === 'string' && v.windows.url.indexOf(pre) === 0) document.getElementById('dl-win').href = v.windows.url;
       if (v.sha256) {
         var ol = document.getElementById('sumlist');
         Object.keys(v.sha256).forEach(function (name) {
@@ -171,8 +176,9 @@ footer .co{font-size:13px;margin-top:4px}
       rels.forEach(function (rel) {
         (rel.assets || []).forEach(function (a) {
           var n = (a.name || '').toLowerCase();
-          if (n.slice(-4) === '.apk') apk += a.download_count || 0;
-          else if (n.indexOf('windows') >= 0 && n.slice(-4) === '.zip') win += a.download_count || 0;
+          // only Daftari's own files (the same repository hosts other apps)
+          if (n === 'daftari.apk') apk += a.download_count || 0;
+          else if (n === 'daftari-windows.zip') win += a.download_count || 0;
         });
       });
       if (apk) document.getElementById('c-apk').innerHTML = dl + ' ' + fmt(apk) + ' تنزيل';
