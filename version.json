@@ -1,9 +1,20 @@
 {
-  "version": "1.3.0",
-  "date": "2026-11-26",
-  "notes": "إصدار عام: صفحة تنزيل، وفحص التحديثات من الإعدادات.",
+  "version": "1.4.0",
+  "date": "2026-11-27",
+  "notes": "التحديث من داخل التطبيق: زر «تحديث» ينزّل الإصدار الجديد ويتحقق منه ويثبّته.",
+  "windows": {
+    "url": "https://github.com/jihadTH4/jihadTH4.github.io/releases/download/v1.4.0/Daftari-windows.zip",
+    "sha256": "47a23615d604e5ee658d88974556e227bb32cf4b62138419d4eea719eb0414f8",
+    "size": 3730247
+  },
+  "android": {
+    "url": "https://github.com/jihadTH4/jihadTH4.github.io/releases/download/v1.4.0/Daftari.apk",
+    "sha256": "099334bc27e3d60f0322ded69ce590915737abc687082b3e474c880aad8fc299",
+    "size": 15858285,
+    "versionCode": 8
+  },
   "sha256": {
-    "Daftari.apk": "aec02dfe65cbde6ada50ff536267a5d517b84cd3be10c993878eed5f44c515b8",
-    "Daftari-windows.zip": "8884dc03ec6ebc9609dfe1fa6559dcd074013517fcbc653c879d47a3c3d49efe"
+    "Daftari.apk": "099334bc27e3d60f0322ded69ce590915737abc687082b3e474c880aad8fc299",
+    "Daftari-windows.zip": "47a23615d604e5ee658d88974556e227bb32cf4b62138419d4eea719eb0414f8"
   }
 }
