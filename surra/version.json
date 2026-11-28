@@ -6,5 +6,11 @@
     "url": "https://jihadth4.github.io/surra/0.1.0/Surra-windows.zip",
     "sha256": "68ba91e28f5d13147b89cd9c367fe0065f5dc78c660ad2bad7b9b7ca89da7e05",
     "size": 3383681
+  },
+  "android": {
+    "url": "https://jihadth4.github.io/surra/0.1.0/Surra.apk",
+    "sha256": "73d90236cb8810735dfaf7601e4245597ae1d5ee98ded0d528f93bdf74f1b0b0",
+    "size": 13781173,
+    "versionCode": 2
   }
 }
