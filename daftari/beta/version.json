@@ -1,0 +1,20 @@
+{
+  "version": "2.0.0",
+  "date": "2026-12-02",
+  "notes": "النسخة التجريبية الأولى من دفتري 2.0: دفتر واحد للحركات بدل أربعة دفاتر. الدفع للتاجر ينقص المحفظة ولا يُحسب مصروفاً ثانياً، والماء والكهرباء في المكان نفسه، ووسم «الأهل / شخصي»، وكشف حساب لكل تاجر.",
+  "windows": {
+    "url": "https://jihadth4.github.io/daftari/beta/2.0.0/DaftariBeta-windows.zip",
+    "sha256": "c34e5617fe0d9c9542042ff81976e4e1f5904e70b3820736c1d1ec405f495904",
+    "size": 3970055
+  },
+  "android": {
+    "url": "https://jihadth4.github.io/daftari/beta/2.0.0/DaftariBeta.apk",
+    "sha256": "eb41fe9621b5f2e9a0c9bb80d5f7c8c0b50b265e0aca140ad8d5d2bd911f8dab",
+    "size": 16682243,
+    "versionCode": 19
+  },
+  "sha256": {
+    "DaftariBeta.apk": "eb41fe9621b5f2e9a0c9bb80d5f7c8c0b50b265e0aca140ad8d5d2bd911f8dab",
+    "DaftariBeta-windows.zip": "c34e5617fe0d9c9542042ff81976e4e1f5904e70b3820736c1d1ec405f495904"
+  }
+}
