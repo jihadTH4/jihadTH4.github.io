@@ -1,20 +1,20 @@
 {
-  "version": "1.5.1",
-  "date": "2026-11-29",
-  "notes": "في «مصاريفي» صار لكل تصنيف أيقونة في بطاقة «الأقسام» مع مبلغه وعدد سجلاته. اضغط أي قسم لترى سجلاته وتعدّلها أو تضيف فيه، وأضف أقساماً جديدة مثل المشتريات والأجور بأيقونتها.",
+  "version": "2.0.0",
+  "date": "2026-12-02",
+  "notes": "دفتري 2.0: دفتر واحد للحركات بدل أربعة دفاتر. الدفع للتاجر من محفظة ينقص المحفظة ويقلل ما عليك له ولا يُحسب مصروفاً ثانياً. الماء والكهرباء والمصاريف في مكان واحد، ووسم «الأهل / شخصي» لكل حركة، وكشف حساب لكل تاجر. بياناتك القديمة تنتقل تلقائياً بعد نسخة احتياطية. عند أول فتح أدخل كم في كل محفظة الآن.",
   "windows": {
-    "url": "https://jihadth4.github.io/daftari/1.5.1/Daftari-windows.zip",
-    "sha256": "725ec425f3c01a76c25c572f102118894e6b77e583e57b4fe60bb09edb16a44e",
-    "size": 3790010
+    "url": "https://jihadth4.github.io/daftari/2.0.0/Daftari-windows.zip",
+    "sha256": "3af703610b291b13e1a3e9477d91d239839d049c9481d01c265b81d254c0a158",
+    "size": 3970125
   },
   "android": {
-    "url": "https://jihadth4.github.io/daftari/1.5.1/Daftari.apk",
-    "sha256": "4cc32fac48fa7187b317755f746a765b08f785a0f3ff67d9dc51a11caa44a2ec",
-    "size": 16116466,
-    "versionCode": 14
+    "url": "https://jihadth4.github.io/daftari/2.0.0/Daftari.apk",
+    "sha256": "fd840315678446a83abca0ae901bf4134d2082722b31f4117fb47d06a3d65789",
+    "size": 16682243,
+    "versionCode": 20
   },
   "sha256": {
-    "Daftari.apk": "4cc32fac48fa7187b317755f746a765b08f785a0f3ff67d9dc51a11caa44a2ec",
-    "Daftari-windows.zip": "725ec425f3c01a76c25c572f102118894e6b77e583e57b4fe60bb09edb16a44e"
+    "Daftari.apk": "fd840315678446a83abca0ae901bf4134d2082722b31f4117fb47d06a3d65789",
+    "Daftari-windows.zip": "3af703610b291b13e1a3e9477d91d239839d049c9481d01c265b81d254c0a158"
   }
 }
