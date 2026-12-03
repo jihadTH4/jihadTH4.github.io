@@ -1,20 +1,20 @@
 {
-  "version": "2.0.2",
+  "version": "2.0.3",
   "date": "2026-12-03",
-  "notes": "كشف حساب التاجر بكلمات واضحة: أخذت، دفعت، والرصيد «عليك» أو «لك». المشتريات المدفوعة فوراً تظهر في كشف التاجر أيضاً، وتظهر أصنافها.",
+  "notes": "إصلاح مزامنة Google Drive في نسخة ويندوز، وأيقونة «المزيد» الناقصة في الهاتف، وقائمة المزيد صارت بطاقات مرتبة في مجموعات.",
   "windows": {
-    "url": "https://jihadth4.github.io/daftari/2.0.2/Daftari-windows.zip",
-    "sha256": "0b8aab8b280ab599af7884c5b5613a539272526b8dc526d192df829ca309894f",
-    "size": 3972262
+    "url": "https://jihadth4.github.io/daftari/2.0.3/Daftari-windows.zip",
+    "sha256": "c2c40de57944556b5741e248abecc0ca0de19528d991ade14435f3d16e851a8f",
+    "size": 3972516
   },
   "android": {
-    "url": "https://jihadth4.github.io/daftari/2.0.2/Daftari.apk",
-    "sha256": "b91e9b52f59d3c30b195e51fce3918dbcdaa699b86da645296e1968bf4a7cad3",
+    "url": "https://jihadth4.github.io/daftari/2.0.3/Daftari.apk",
+    "sha256": "c0acc7ca1fed98e2bb91717abaf53f03eb42cc5252723ea0f493be67b79cc2a1",
     "size": 16690435,
-    "versionCode": 23
+    "versionCode": 25
   },
   "sha256": {
-    "Daftari.apk": "b91e9b52f59d3c30b195e51fce3918dbcdaa699b86da645296e1968bf4a7cad3",
-    "Daftari-windows.zip": "0b8aab8b280ab599af7884c5b5613a539272526b8dc526d192df829ca309894f"
+    "Daftari.apk": "c0acc7ca1fed98e2bb91717abaf53f03eb42cc5252723ea0f493be67b79cc2a1",
+    "Daftari-windows.zip": "c2c40de57944556b5741e248abecc0ca0de19528d991ade14435f3d16e851a8f"
   }
 }
