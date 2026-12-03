@@ -1,20 +1,20 @@
 {
-  "version": "2.0.3",
+  "version": "2.0.4",
   "date": "2026-12-03",
-  "notes": "إصلاح مزامنة Google Drive في نسخة ويندوز، وأيقونة «المزيد» الناقصة في الهاتف، وقائمة المزيد صارت بطاقات مرتبة في مجموعات.",
+  "notes": "النوافذ على الهاتف صارت ورقة تصعد من أسفل الشاشة بمقاس مناسب، يتحرك محتواها بالتمرير وزر الحفظ ظاهر دائماً.",
   "windows": {
-    "url": "https://jihadth4.github.io/daftari/2.0.3/Daftari-windows.zip",
-    "sha256": "c2c40de57944556b5741e248abecc0ca0de19528d991ade14435f3d16e851a8f",
-    "size": 3972516
+    "url": "https://jihadth4.github.io/daftari/2.0.4/Daftari-windows.zip",
+    "sha256": "98660a40c8a226bc7a1aaabff0d002ed1e87f8ca5c20082b250ca6c3da483ba5",
+    "size": 3972557
   },
   "android": {
-    "url": "https://jihadth4.github.io/daftari/2.0.3/Daftari.apk",
-    "sha256": "c0acc7ca1fed98e2bb91717abaf53f03eb42cc5252723ea0f493be67b79cc2a1",
+    "url": "https://jihadth4.github.io/daftari/2.0.4/Daftari.apk",
+    "sha256": "54918d910a8e9256129cdf1252306974e24149d364fbd1d7e2f875274b487f8a",
     "size": 16690435,
-    "versionCode": 25
+    "versionCode": 27
   },
   "sha256": {
-    "Daftari.apk": "c0acc7ca1fed98e2bb91717abaf53f03eb42cc5252723ea0f493be67b79cc2a1",
-    "Daftari-windows.zip": "c2c40de57944556b5741e248abecc0ca0de19528d991ade14435f3d16e851a8f"
+    "Daftari.apk": "54918d910a8e9256129cdf1252306974e24149d364fbd1d7e2f875274b487f8a",
+    "Daftari-windows.zip": "98660a40c8a226bc7a1aaabff0d002ed1e87f8ca5c20082b250ca6c3da483ba5"
   }
 }
