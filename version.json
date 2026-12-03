@@ -1,20 +1,20 @@
 {
-  "version": "2.0.1",
+  "version": "2.0.2",
   "date": "2026-12-03",
-  "notes": "تسجيل أبسط: اكتب من أين اشتريت وكم المبلغ واختر «دفعت» أو «لم أدفع بعد»، مع إمكانية ذكر الأصناف وأسعارها أو الاكتفاء بالإجمالي. كل سجل يظهر بشارة خضراء «مدفوع» أو وردية «دين». لم يعد التطبيق يسألك عن أرصدتك، ونوافذه أخف وبلا حركات ثقيلة.",
+  "notes": "كشف حساب التاجر بكلمات واضحة: أخذت، دفعت، والرصيد «عليك» أو «لك». المشتريات المدفوعة فوراً تظهر في كشف التاجر أيضاً، وتظهر أصنافها.",
   "windows": {
-    "url": "https://jihadth4.github.io/daftari/2.0.1/Daftari-windows.zip",
-    "sha256": "58eabbcdb1548b199437328d33b9d7be51227f510e31973143fb24e127eefe70",
-    "size": 3971938
+    "url": "https://jihadth4.github.io/daftari/2.0.2/Daftari-windows.zip",
+    "sha256": "0b8aab8b280ab599af7884c5b5613a539272526b8dc526d192df829ca309894f",
+    "size": 3972262
   },
   "android": {
-    "url": "https://jihadth4.github.io/daftari/2.0.1/Daftari.apk",
-    "sha256": "5cc77d388b80ba8f507766b0ee02f7c2e36de7b9f1ddf57918325047600750cf",
-    "size": 16686339,
-    "versionCode": 21
+    "url": "https://jihadth4.github.io/daftari/2.0.2/Daftari.apk",
+    "sha256": "b91e9b52f59d3c30b195e51fce3918dbcdaa699b86da645296e1968bf4a7cad3",
+    "size": 16690435,
+    "versionCode": 23
   },
   "sha256": {
-    "Daftari.apk": "5cc77d388b80ba8f507766b0ee02f7c2e36de7b9f1ddf57918325047600750cf",
-    "Daftari-windows.zip": "58eabbcdb1548b199437328d33b9d7be51227f510e31973143fb24e127eefe70"
+    "Daftari.apk": "b91e9b52f59d3c30b195e51fce3918dbcdaa699b86da645296e1968bf4a7cad3",
+    "Daftari-windows.zip": "0b8aab8b280ab599af7884c5b5613a539272526b8dc526d192df829ca309894f"
   }
 }
