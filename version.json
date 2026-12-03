@@ -1,20 +1,20 @@
 {
-  "version": "2.0.0",
-  "date": "2026-12-02",
-  "notes": "دفتري 2.0: دفتر واحد للحركات بدل أربعة دفاتر. الدفع للتاجر من محفظة ينقص المحفظة ويقلل ما عليك له ولا يُحسب مصروفاً ثانياً. الماء والكهرباء والمصاريف في مكان واحد، ووسم «الأهل / شخصي» لكل حركة، وكشف حساب لكل تاجر. بياناتك القديمة تنتقل تلقائياً بعد نسخة احتياطية. عند أول فتح أدخل كم في كل محفظة الآن.",
+  "version": "2.0.1",
+  "date": "2026-12-03",
+  "notes": "تسجيل أبسط: اكتب من أين اشتريت وكم المبلغ واختر «دفعت» أو «لم أدفع بعد»، مع إمكانية ذكر الأصناف وأسعارها أو الاكتفاء بالإجمالي. كل سجل يظهر بشارة خضراء «مدفوع» أو وردية «دين». لم يعد التطبيق يسألك عن أرصدتك، ونوافذه أخف وبلا حركات ثقيلة.",
   "windows": {
-    "url": "https://jihadth4.github.io/daftari/2.0.0/Daftari-windows.zip",
-    "sha256": "3af703610b291b13e1a3e9477d91d239839d049c9481d01c265b81d254c0a158",
-    "size": 3970125
+    "url": "https://jihadth4.github.io/daftari/2.0.1/Daftari-windows.zip",
+    "sha256": "58eabbcdb1548b199437328d33b9d7be51227f510e31973143fb24e127eefe70",
+    "size": 3971938
   },
   "android": {
-    "url": "https://jihadth4.github.io/daftari/2.0.0/Daftari.apk",
-    "sha256": "fd840315678446a83abca0ae901bf4134d2082722b31f4117fb47d06a3d65789",
-    "size": 16682243,
-    "versionCode": 20
+    "url": "https://jihadth4.github.io/daftari/2.0.1/Daftari.apk",
+    "sha256": "5cc77d388b80ba8f507766b0ee02f7c2e36de7b9f1ddf57918325047600750cf",
+    "size": 16686339,
+    "versionCode": 21
   },
   "sha256": {
-    "Daftari.apk": "fd840315678446a83abca0ae901bf4134d2082722b31f4117fb47d06a3d65789",
-    "Daftari-windows.zip": "3af703610b291b13e1a3e9477d91d239839d049c9481d01c265b81d254c0a158"
+    "Daftari.apk": "5cc77d388b80ba8f507766b0ee02f7c2e36de7b9f1ddf57918325047600750cf",
+    "Daftari-windows.zip": "58eabbcdb1548b199437328d33b9d7be51227f510e31973143fb24e127eefe70"
   }
 }
