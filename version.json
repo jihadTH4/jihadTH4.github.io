@@ -1,20 +1,20 @@
 {
-  "version": "2.6.0",
+  "version": "2.6.1",
   "date": "2026-12-04",
-  "notes": "يظهر تنبيه التحديث تلقائياً عند فتح البرنامج. في ديون الأشخاص صار بالإمكان تسجيل ما أقرضته لشخص (له عندي) وما سدّده لي بجانب ديونك له. تصدير Excel شامل لكل الأقسام (الديون، الأشخاص، مصاريفي، الماء، السجلات) بفترة وشروط تختارها. فلتر تاريخ من/إلى واضح في حركات مصاريفي. زخارف خفيفة تميّز كل قسم.",
+  "notes": "الزخارف صارت على البطاقة الرئيسية في أعلى كل قسم فقط (الديون، مصاريفي، الماء، الكهرباء) بخطوط خفيفة. إصلاح لوحة الديون على الهاتف حيث كان جزء منها خارج الشاشة.",
   "windows": {
-    "url": "https://jihadth4.github.io/daftari/2.6.0/Daftari-windows.zip",
-    "sha256": "79df4e6a4536633ee93282d28b0a03fead8aaaf3e2533bc7e5f7f628c9c2cdeb",
-    "size": 3946661
+    "url": "https://jihadth4.github.io/daftari/2.6.1/Daftari-windows.zip",
+    "sha256": "61150d50617d47cf04631985d792864e0f61d5edf7595f9dca1fd23f83937ed9",
+    "size": 3947681
   },
   "android": {
-    "url": "https://jihadth4.github.io/daftari/2.6.0/Daftari.apk",
-    "sha256": "95f5975e0f2c8fc200841120889e2e12e50fc051f668d06fd266f2bd6eff085a",
+    "url": "https://jihadth4.github.io/daftari/2.6.1/Daftari.apk",
+    "sha256": "2652dc9b5722a25849630ac891397cbcd97cba9b90fd0e7b2e3f12e7ad6f7e00",
     "size": 16764045,
-    "versionCode": 39
+    "versionCode": 40
   },
   "sha256": {
-    "https://jihadth4.github.io/daftari/2.6.0/Daftari-windows.zip": "79df4e6a4536633ee93282d28b0a03fead8aaaf3e2533bc7e5f7f628c9c2cdeb",
-    "https://jihadth4.github.io/daftari/2.6.0/Daftari.apk": "95f5975e0f2c8fc200841120889e2e12e50fc051f668d06fd266f2bd6eff085a"
+    "https://jihadth4.github.io/daftari/2.6.1/Daftari-windows.zip": "61150d50617d47cf04631985d792864e0f61d5edf7595f9dca1fd23f83937ed9",
+    "https://jihadth4.github.io/daftari/2.6.1/Daftari.apk": "2652dc9b5722a25849630ac891397cbcd97cba9b90fd0e7b2e3f12e7ad6f7e00"
   }
 }
