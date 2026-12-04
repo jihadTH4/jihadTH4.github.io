@@ -1,20 +1,20 @@
 {
-  "version": "2.6.2",
+  "version": "2.7.0",
   "date": "2026-12-04",
-  "notes": "خط عربي مرفق مع البرنامج (تجوال) ليظهر على الهاتف بمظهر قريب من نسخة الويندوز بدل خط النظام. نسخة الويندوز لا تتغير.",
+  "notes": "حركات متكررة (إيجار، اشتراكات، أقساط، راتب) تُسجَّل تلقائياً، وتذكيرات بالمواعيد، وتنبيه عند اقتراب ميزانية التصنيف أو تجاوزها، وبطاقة «ابدأ في ثلاث خطوات» للدفتر الجديد، واختصار «إضافة مصروف» على أيقونة التطبيق في أندرويد.",
   "windows": {
-    "url": "https://jihadth4.github.io/daftari/2.6.2/Daftari-windows.zip",
-    "sha256": "9dd5020b020683106c35316a327eaf799efe7b271bcfc57c74553bd985fb44e6",
-    "size": 4011425
+    "url": "https://jihadth4.github.io/daftari/2.7.0/Daftari-windows.zip",
+    "sha256": "d98097d0a24f3bf1009b44c36fb9f1ac885552eec6986cc2223c0424ceaf55e4",
+    "size": 4027669
   },
   "android": {
-    "url": "https://jihadth4.github.io/daftari/2.6.2/Daftari.apk",
-    "sha256": "e989d192c721ac3d99c88b72828c1780f4e55eba147c64072ea8a9536aaf094c",
-    "size": 16822028,
-    "versionCode": 41
+    "url": "https://jihadth4.github.io/daftari/2.7.0/Daftari.apk",
+    "sha256": "ee8ae45aae5d4c1d6e4a3fa61ca0855fd48957cb9b3e08da3976f532938c9db9",
+    "size": 16916356,
+    "versionCode": 42
   },
   "sha256": {
-    "https://jihadth4.github.io/daftari/2.6.2/Daftari-windows.zip": "9dd5020b020683106c35316a327eaf799efe7b271bcfc57c74553bd985fb44e6",
-    "https://jihadth4.github.io/daftari/2.6.2/Daftari.apk": "e989d192c721ac3d99c88b72828c1780f4e55eba147c64072ea8a9536aaf094c"
+    "https://jihadth4.github.io/daftari/2.7.0/Daftari-windows.zip": "d98097d0a24f3bf1009b44c36fb9f1ac885552eec6986cc2223c0424ceaf55e4",
+    "https://jihadth4.github.io/daftari/2.7.0/Daftari.apk": "ee8ae45aae5d4c1d6e4a3fa61ca0855fd48957cb9b3e08da3976f532938c9db9"
   }
 }
