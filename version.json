@@ -1,20 +1,20 @@
 {
-  "version": "2.2.0",
+  "version": "2.2.1",
   "date": "2026-12-04",
-  "notes": "مصاريفي: سجّل ما اشتريته بالأصناف والكمية والسعر (بسكويت ×1 بسعر 1…) فيُحسب الإجمالي ويُخصم من مصروفك، أو اكتفِ بالإجمالي. الأصناف تُحفظ وتُقترح لاحقاً مع آخر سعر، وتظهر في القوائم وتصدير Excel.",
+  "notes": "الكهرباء: بطاقة إحصائيات جديدة (مجموع المسحوب والفواتير، متوسط الفاتورة، المعدل الشهري، أعلى وأقل سحب، اتجاه الاستهلاك، ومخطط أعمدة لآخر الفواتير).",
   "windows": {
-    "url": "https://jihadth4.github.io/daftari/2.2.0/Daftari-windows.zip",
-    "sha256": "dbf0a885bbef2edb994c6592bd5dc2e32a789a030a4d600619ca6e7b0b6fbc49",
-    "size": 3875037
+    "url": "https://jihadth4.github.io/daftari/2.2.1/Daftari-windows.zip",
+    "sha256": "333474455d77fbc0661559e38761a82c36386d388739289b075e42f74b374fc1",
+    "size": 3878353
   },
   "android": {
-    "url": "https://jihadth4.github.io/daftari/2.2.0/Daftari.apk",
-    "sha256": "84054f9913c0811e7f4825de647085671f7c6904be2fba4bc8a0f266e20d6ea7",
+    "url": "https://jihadth4.github.io/daftari/2.2.1/Daftari.apk",
+    "sha256": "22aa41cd1b846d56978eac68544f8c76a0a2bf8b5cb9aeb60a5b46a291a0819c",
     "size": 16567026,
-    "versionCode": 33
+    "versionCode": 35
   },
   "sha256": {
-    "https://jihadth4.github.io/daftari/2.2.0/Daftari-windows.zip": "dbf0a885bbef2edb994c6592bd5dc2e32a789a030a4d600619ca6e7b0b6fbc49",
-    "https://jihadth4.github.io/daftari/2.2.0/Daftari.apk": "84054f9913c0811e7f4825de647085671f7c6904be2fba4bc8a0f266e20d6ea7"
+    "https://jihadth4.github.io/daftari/2.2.1/Daftari-windows.zip": "333474455d77fbc0661559e38761a82c36386d388739289b075e42f74b374fc1",
+    "https://jihadth4.github.io/daftari/2.2.1/Daftari.apk": "22aa41cd1b846d56978eac68544f8c76a0a2bf8b5cb9aeb60a5b46a291a0819c"
   }
 }
