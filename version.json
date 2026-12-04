@@ -1,20 +1,20 @@
 {
-  "version": "2.4.0",
+  "version": "2.5.0",
   "date": "2026-12-04",
-  "notes": "شعارات صغيرة بجانب بنك فلسطين وبنك إسلامي وبال باي وجوال باي ومالشات في اختيار طريقة الدفع والقوائم. بطاقة «المدفوع حسب طريقة الدفع» في لوحة الديون، و«المصروف حسب طريقة الدفع» في تقارير مصاريفي.",
+  "notes": "ديون الأشخاص في لوحة الديون: قسم للأشخاص العاديين (الاسم والمبلغ المطلوب منك، وعند السداد تختار طريقة الدفع) إلى جانب قسم التجار كما هو. قراءة رسائل واتساب صارت مطوية افتراضياً. خيارات العملة: شيكل (الافتراضي) ودولار ودينار أردني ويورو وغيرها مع رموزها.",
   "windows": {
-    "url": "https://jihadth4.github.io/daftari/2.4.0/Daftari-windows.zip",
-    "sha256": "3d0ddc742ce90bffcd1e188ee6f849c7a5821af0c1b81206242b2ae46a51d67e",
-    "size": 3908670
+    "url": "https://jihadth4.github.io/daftari/2.5.0/Daftari-windows.zip",
+    "sha256": "9a5c060217306dd0d69ca06f155d9aa5fb1fb5a8b589740c5ecb4033beaca592",
+    "size": 3909487
   },
   "android": {
-    "url": "https://jihadth4.github.io/daftari/2.4.0/Daftari.apk",
-    "sha256": "6606c8ee95854ef387ffc7f8241f1cf4d8223a299991d43d144fcbd130e4131d",
-    "size": 16592013,
-    "versionCode": 37
+    "url": "https://jihadth4.github.io/daftari/2.5.0/Daftari.apk",
+    "sha256": "140b6218aeb18d2c940709bc82ea950caf7e996d56a68056cc30ca6a96ef5859",
+    "size": 16604301,
+    "versionCode": 38
   },
   "sha256": {
-    "https://jihadth4.github.io/daftari/2.4.0/Daftari-windows.zip": "3d0ddc742ce90bffcd1e188ee6f849c7a5821af0c1b81206242b2ae46a51d67e",
-    "https://jihadth4.github.io/daftari/2.4.0/Daftari.apk": "6606c8ee95854ef387ffc7f8241f1cf4d8223a299991d43d144fcbd130e4131d"
+    "https://jihadth4.github.io/daftari/2.5.0/Daftari-windows.zip": "9a5c060217306dd0d69ca06f155d9aa5fb1fb5a8b589740c5ecb4033beaca592",
+    "https://jihadth4.github.io/daftari/2.5.0/Daftari.apk": "140b6218aeb18d2c940709bc82ea950caf7e996d56a68056cc30ca6a96ef5859"
   }
 }
