@@ -1,20 +1,20 @@
 {
-  "version": "2.0.4",
-  "date": "2026-12-03",
-  "notes": "النوافذ على الهاتف صارت ورقة تصعد من أسفل الشاشة بمقاس مناسب، يتحرك محتواها بالتمرير وزر الحفظ ظاهر دائماً.",
+  "version": "2.0.6",
+  "date": "2026-12-04",
+  "notes": "العودة إلى الأقسام الكلاسيكية (مصاريفي، الديون، الماء، الفواتير) كواجهة للتطبيق. الدفتر الموحّد الجديد متوقف وبياناته محفوظة كما هي، ولم يُحذف شيء.",
   "windows": {
-    "url": "https://jihadth4.github.io/daftari/2.0.4/Daftari-windows.zip",
-    "sha256": "98660a40c8a226bc7a1aaabff0d002ed1e87f8ca5c20082b250ca6c3da483ba5",
-    "size": 3972557
+    "url": "https://jihadth4.github.io/daftari/2.0.6/Daftari-windows.zip",
+    "sha256": "3312da237cfb520f241b7b32123d94b8d0e003b7a0bd3f4c6e788351f44fdf2f",
+    "size": 3922915
   },
   "android": {
-    "url": "https://jihadth4.github.io/daftari/2.0.4/Daftari.apk",
-    "sha256": "54918d910a8e9256129cdf1252306974e24149d364fbd1d7e2f875274b487f8a",
-    "size": 16690435,
-    "versionCode": 27
+    "url": "https://jihadth4.github.io/daftari/2.0.6/Daftari.apk",
+    "sha256": "6b66dd065a8d446018f955370d2935b96d2f86ac81542cc05e60526346bc6d62",
+    "size": 16550642,
+    "versionCode": 31
   },
   "sha256": {
-    "Daftari.apk": "54918d910a8e9256129cdf1252306974e24149d364fbd1d7e2f875274b487f8a",
-    "Daftari-windows.zip": "98660a40c8a226bc7a1aaabff0d002ed1e87f8ca5c20082b250ca6c3da483ba5"
+    "Daftari.apk": "6b66dd065a8d446018f955370d2935b96d2f86ac81542cc05e60526346bc6d62",
+    "Daftari-windows.zip": "3312da237cfb520f241b7b32123d94b8d0e003b7a0bd3f4c6e788351f44fdf2f"
   }
 }
