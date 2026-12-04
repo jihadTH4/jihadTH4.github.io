@@ -1,20 +1,20 @@
 {
-  "version": "2.7.0",
+  "version": "2.8.0",
   "date": "2026-12-04",
-  "notes": "حركات متكررة (إيجار، اشتراكات، أقساط، راتب) تُسجَّل تلقائياً، وتذكيرات بالمواعيد، وتنبيه عند اقتراب ميزانية التصنيف أو تجاوزها، وبطاقة «ابدأ في ثلاث خطوات» للدفتر الجديد، واختصار «إضافة مصروف» على أيقونة التطبيق في أندرويد.",
+  "notes": "حفظ أسرع، ونسخة احتياطية تُحفظ خارج الجهاز وتُستعاد على جهاز جديد بمفتاح الاسترداد، وعملة لكل حركة مع سعر الصرف، وأزرار تستجيب فوراً، وإصلاح خلل في نافذة الحركة المتكررة.",
   "windows": {
-    "url": "https://jihadth4.github.io/daftari/2.7.0/Daftari-windows.zip",
-    "sha256": "d98097d0a24f3bf1009b44c36fb9f1ac885552eec6986cc2223c0424ceaf55e4",
-    "size": 4027669
+    "url": "https://jihadth4.github.io/daftari/2.8.0/Daftari-windows.zip",
+    "sha256": "a2c69f55099296bad97c439d4463ed73ad59ae6fc11a38eab89257198b405238",
+    "size": 4032366
   },
   "android": {
-    "url": "https://jihadth4.github.io/daftari/2.7.0/Daftari.apk",
-    "sha256": "ee8ae45aae5d4c1d6e4a3fa61ca0855fd48957cb9b3e08da3976f532938c9db9",
-    "size": 16916356,
-    "versionCode": 42
+    "url": "https://jihadth4.github.io/daftari/2.8.0/Daftari.apk",
+    "sha256": "cdb4eb2f520691f3ca3ca4f68fbd2171620b935ec6a3f4ac47fdde903d9c7a9e",
+    "size": 16945158,
+    "versionCode": 43
   },
   "sha256": {
-    "https://jihadth4.github.io/daftari/2.7.0/Daftari-windows.zip": "d98097d0a24f3bf1009b44c36fb9f1ac885552eec6986cc2223c0424ceaf55e4",
-    "https://jihadth4.github.io/daftari/2.7.0/Daftari.apk": "ee8ae45aae5d4c1d6e4a3fa61ca0855fd48957cb9b3e08da3976f532938c9db9"
+    "https://jihadth4.github.io/daftari/2.8.0/Daftari-windows.zip": "a2c69f55099296bad97c439d4463ed73ad59ae6fc11a38eab89257198b405238",
+    "https://jihadth4.github.io/daftari/2.8.0/Daftari.apk": "cdb4eb2f520691f3ca3ca4f68fbd2171620b935ec6a3f4ac47fdde903d9c7a9e"
   }
 }
