@@ -1,20 +1,20 @@
 {
-  "version": "2.3.0",
+  "version": "2.4.0",
   "date": "2026-12-04",
-  "notes": "إزالة خانة الساعة من كل البرنامج (اليوم فقط). طرق الدفع صارت ثلاث رئيسية: نقداً، دفع إلكتروني (بال باي، جوال باي، مالشات، تحويل بنكي ← بنك فلسطين، بنك إسلامي)، بطاقة، مع إضافة بنك أو محفظة جديدة وحفظها مع الباقي، في المصاريف والديون والكهرباء.",
+  "notes": "شعارات صغيرة بجانب بنك فلسطين وبنك إسلامي وبال باي وجوال باي ومالشات في اختيار طريقة الدفع والقوائم. بطاقة «المدفوع حسب طريقة الدفع» في لوحة الديون، و«المصروف حسب طريقة الدفع» في تقارير مصاريفي.",
   "windows": {
-    "url": "https://jihadth4.github.io/daftari/2.3.0/Daftari-windows.zip",
-    "sha256": "f9883c7319bd09a311087a9dda2dd028eb60c6b8832ff5785bcb6cfd874fba92",
-    "size": 3877903
+    "url": "https://jihadth4.github.io/daftari/2.4.0/Daftari-windows.zip",
+    "sha256": "3d0ddc742ce90bffcd1e188ee6f849c7a5821af0c1b81206242b2ae46a51d67e",
+    "size": 3908670
   },
   "android": {
-    "url": "https://jihadth4.github.io/daftari/2.3.0/Daftari.apk",
-    "sha256": "d419cd0eabd24eb93d9058390d66c7fd39a45fdb39620ba95dd1c256e93914f5",
-    "size": 16558901,
-    "versionCode": 36
+    "url": "https://jihadth4.github.io/daftari/2.4.0/Daftari.apk",
+    "sha256": "6606c8ee95854ef387ffc7f8241f1cf4d8223a299991d43d144fcbd130e4131d",
+    "size": 16592013,
+    "versionCode": 37
   },
   "sha256": {
-    "https://jihadth4.github.io/daftari/2.3.0/Daftari-windows.zip": "f9883c7319bd09a311087a9dda2dd028eb60c6b8832ff5785bcb6cfd874fba92",
-    "https://jihadth4.github.io/daftari/2.3.0/Daftari.apk": "d419cd0eabd24eb93d9058390d66c7fd39a45fdb39620ba95dd1c256e93914f5"
+    "https://jihadth4.github.io/daftari/2.4.0/Daftari-windows.zip": "3d0ddc742ce90bffcd1e188ee6f849c7a5821af0c1b81206242b2ae46a51d67e",
+    "https://jihadth4.github.io/daftari/2.4.0/Daftari.apk": "6606c8ee95854ef387ffc7f8241f1cf4d8223a299991d43d144fcbd130e4131d"
   }
 }
