@@ -1,20 +1,20 @@
 {
-  "version": "2.6.1",
+  "version": "2.6.2",
   "date": "2026-12-04",
-  "notes": "الزخارف صارت على البطاقة الرئيسية في أعلى كل قسم فقط (الديون، مصاريفي، الماء، الكهرباء) بخطوط خفيفة. إصلاح لوحة الديون على الهاتف حيث كان جزء منها خارج الشاشة.",
+  "notes": "خط عربي مرفق مع البرنامج (تجوال) ليظهر على الهاتف بمظهر قريب من نسخة الويندوز بدل خط النظام. نسخة الويندوز لا تتغير.",
   "windows": {
-    "url": "https://jihadth4.github.io/daftari/2.6.1/Daftari-windows.zip",
-    "sha256": "61150d50617d47cf04631985d792864e0f61d5edf7595f9dca1fd23f83937ed9",
-    "size": 3947681
+    "url": "https://jihadth4.github.io/daftari/2.6.2/Daftari-windows.zip",
+    "sha256": "9dd5020b020683106c35316a327eaf799efe7b271bcfc57c74553bd985fb44e6",
+    "size": 4011425
   },
   "android": {
-    "url": "https://jihadth4.github.io/daftari/2.6.1/Daftari.apk",
-    "sha256": "2652dc9b5722a25849630ac891397cbcd97cba9b90fd0e7b2e3f12e7ad6f7e00",
-    "size": 16764045,
-    "versionCode": 40
+    "url": "https://jihadth4.github.io/daftari/2.6.2/Daftari.apk",
+    "sha256": "e989d192c721ac3d99c88b72828c1780f4e55eba147c64072ea8a9536aaf094c",
+    "size": 16822028,
+    "versionCode": 41
   },
   "sha256": {
-    "https://jihadth4.github.io/daftari/2.6.1/Daftari-windows.zip": "61150d50617d47cf04631985d792864e0f61d5edf7595f9dca1fd23f83937ed9",
-    "https://jihadth4.github.io/daftari/2.6.1/Daftari.apk": "2652dc9b5722a25849630ac891397cbcd97cba9b90fd0e7b2e3f12e7ad6f7e00"
+    "https://jihadth4.github.io/daftari/2.6.2/Daftari-windows.zip": "9dd5020b020683106c35316a327eaf799efe7b271bcfc57c74553bd985fb44e6",
+    "https://jihadth4.github.io/daftari/2.6.2/Daftari.apk": "e989d192c721ac3d99c88b72828c1780f4e55eba147c64072ea8a9536aaf094c"
   }
 }
