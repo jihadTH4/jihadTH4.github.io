@@ -1,20 +1,20 @@
 {
-  "version": "2.1.0",
+  "version": "2.2.0",
   "date": "2026-12-04",
-  "notes": "الإعدادات: التحديثات في الأعلى ببطاقة أجمل وإخفاء بطاقة نقل البيانات القديمة. مصاريفي: «مصروف جديد» صفحة بدل النافذة، التصنيف اختياري مع إنشاء تصنيف جديد في مكانه، بدون تسجيل الساعة (اليوم فقط)، وإضافة طرق دفع جديدة تُحفظ مع الباقي.",
+  "notes": "مصاريفي: سجّل ما اشتريته بالأصناف والكمية والسعر (بسكويت ×1 بسعر 1…) فيُحسب الإجمالي ويُخصم من مصروفك، أو اكتفِ بالإجمالي. الأصناف تُحفظ وتُقترح لاحقاً مع آخر سعر، وتظهر في القوائم وتصدير Excel.",
   "windows": {
-    "url": "https://jihadth4.github.io/daftari/2.1.0/Daftari-windows.zip",
-    "sha256": "2ec97660fe4d327759a45044c57156636d9ca7f8ad88eae1f6bb258632cec1a8",
-    "size": 3874602
+    "url": "https://jihadth4.github.io/daftari/2.2.0/Daftari-windows.zip",
+    "sha256": "dbf0a885bbef2edb994c6592bd5dc2e32a789a030a4d600619ca6e7b0b6fbc49",
+    "size": 3875037
   },
   "android": {
-    "url": "https://jihadth4.github.io/daftari/2.1.0/Daftari.apk",
-    "sha256": "7d379a36488ec575ebe70d7a95fd6e082cc1bf1b5be3d9b30510fad5f3ea74e6",
-    "size": 16554738,
-    "versionCode": 32
+    "url": "https://jihadth4.github.io/daftari/2.2.0/Daftari.apk",
+    "sha256": "84054f9913c0811e7f4825de647085671f7c6904be2fba4bc8a0f266e20d6ea7",
+    "size": 16567026,
+    "versionCode": 33
   },
   "sha256": {
-    "https://jihadth4.github.io/daftari/2.1.0/Daftari-windows.zip": "2ec97660fe4d327759a45044c57156636d9ca7f8ad88eae1f6bb258632cec1a8",
-    "https://jihadth4.github.io/daftari/2.1.0/Daftari.apk": "7d379a36488ec575ebe70d7a95fd6e082cc1bf1b5be3d9b30510fad5f3ea74e6"
+    "https://jihadth4.github.io/daftari/2.2.0/Daftari-windows.zip": "dbf0a885bbef2edb994c6592bd5dc2e32a789a030a4d600619ca6e7b0b6fbc49",
+    "https://jihadth4.github.io/daftari/2.2.0/Daftari.apk": "84054f9913c0811e7f4825de647085671f7c6904be2fba4bc8a0f266e20d6ea7"
   }
 }
