@@ -1,20 +1,20 @@
 {
-  "version": "2.5.0",
+  "version": "2.6.0",
   "date": "2026-12-04",
-  "notes": "ديون الأشخاص في لوحة الديون: قسم للأشخاص العاديين (الاسم والمبلغ المطلوب منك، وعند السداد تختار طريقة الدفع) إلى جانب قسم التجار كما هو. قراءة رسائل واتساب صارت مطوية افتراضياً. خيارات العملة: شيكل (الافتراضي) ودولار ودينار أردني ويورو وغيرها مع رموزها.",
+  "notes": "يظهر تنبيه التحديث تلقائياً عند فتح البرنامج. في ديون الأشخاص صار بالإمكان تسجيل ما أقرضته لشخص (له عندي) وما سدّده لي بجانب ديونك له. تصدير Excel شامل لكل الأقسام (الديون، الأشخاص، مصاريفي، الماء، السجلات) بفترة وشروط تختارها. فلتر تاريخ من/إلى واضح في حركات مصاريفي. زخارف خفيفة تميّز كل قسم.",
   "windows": {
-    "url": "https://jihadth4.github.io/daftari/2.5.0/Daftari-windows.zip",
-    "sha256": "9a5c060217306dd0d69ca06f155d9aa5fb1fb5a8b589740c5ecb4033beaca592",
-    "size": 3909487
+    "url": "https://jihadth4.github.io/daftari/2.6.0/Daftari-windows.zip",
+    "sha256": "79df4e6a4536633ee93282d28b0a03fead8aaaf3e2533bc7e5f7f628c9c2cdeb",
+    "size": 3946661
   },
   "android": {
-    "url": "https://jihadth4.github.io/daftari/2.5.0/Daftari.apk",
-    "sha256": "140b6218aeb18d2c940709bc82ea950caf7e996d56a68056cc30ca6a96ef5859",
-    "size": 16604301,
-    "versionCode": 38
+    "url": "https://jihadth4.github.io/daftari/2.6.0/Daftari.apk",
+    "sha256": "95f5975e0f2c8fc200841120889e2e12e50fc051f668d06fd266f2bd6eff085a",
+    "size": 16764045,
+    "versionCode": 39
   },
   "sha256": {
-    "https://jihadth4.github.io/daftari/2.5.0/Daftari-windows.zip": "9a5c060217306dd0d69ca06f155d9aa5fb1fb5a8b589740c5ecb4033beaca592",
-    "https://jihadth4.github.io/daftari/2.5.0/Daftari.apk": "140b6218aeb18d2c940709bc82ea950caf7e996d56a68056cc30ca6a96ef5859"
+    "https://jihadth4.github.io/daftari/2.6.0/Daftari-windows.zip": "79df4e6a4536633ee93282d28b0a03fead8aaaf3e2533bc7e5f7f628c9c2cdeb",
+    "https://jihadth4.github.io/daftari/2.6.0/Daftari.apk": "95f5975e0f2c8fc200841120889e2e12e50fc051f668d06fd266f2bd6eff085a"
   }
 }
