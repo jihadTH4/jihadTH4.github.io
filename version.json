@@ -1,20 +1,20 @@
 {
-  "version": "2.0.6",
+  "version": "2.1.0",
   "date": "2026-12-04",
-  "notes": "العودة إلى الأقسام الكلاسيكية (مصاريفي، الديون، الماء، الفواتير) كواجهة للتطبيق. الدفتر الموحّد الجديد متوقف وبياناته محفوظة كما هي، ولم يُحذف شيء.",
+  "notes": "الإعدادات: التحديثات في الأعلى ببطاقة أجمل وإخفاء بطاقة نقل البيانات القديمة. مصاريفي: «مصروف جديد» صفحة بدل النافذة، التصنيف اختياري مع إنشاء تصنيف جديد في مكانه، بدون تسجيل الساعة (اليوم فقط)، وإضافة طرق دفع جديدة تُحفظ مع الباقي.",
   "windows": {
-    "url": "https://jihadth4.github.io/daftari/2.0.6/Daftari-windows.zip",
-    "sha256": "3312da237cfb520f241b7b32123d94b8d0e003b7a0bd3f4c6e788351f44fdf2f",
-    "size": 3922915
+    "url": "https://jihadth4.github.io/daftari/2.1.0/Daftari-windows.zip",
+    "sha256": "2ec97660fe4d327759a45044c57156636d9ca7f8ad88eae1f6bb258632cec1a8",
+    "size": 3874602
   },
   "android": {
-    "url": "https://jihadth4.github.io/daftari/2.0.6/Daftari.apk",
-    "sha256": "6b66dd065a8d446018f955370d2935b96d2f86ac81542cc05e60526346bc6d62",
-    "size": 16550642,
-    "versionCode": 31
+    "url": "https://jihadth4.github.io/daftari/2.1.0/Daftari.apk",
+    "sha256": "7d379a36488ec575ebe70d7a95fd6e082cc1bf1b5be3d9b30510fad5f3ea74e6",
+    "size": 16554738,
+    "versionCode": 32
   },
   "sha256": {
-    "Daftari.apk": "6b66dd065a8d446018f955370d2935b96d2f86ac81542cc05e60526346bc6d62",
-    "Daftari-windows.zip": "3312da237cfb520f241b7b32123d94b8d0e003b7a0bd3f4c6e788351f44fdf2f"
+    "https://jihadth4.github.io/daftari/2.1.0/Daftari-windows.zip": "2ec97660fe4d327759a45044c57156636d9ca7f8ad88eae1f6bb258632cec1a8",
+    "https://jihadth4.github.io/daftari/2.1.0/Daftari.apk": "7d379a36488ec575ebe70d7a95fd6e082cc1bf1b5be3d9b30510fad5f3ea74e6"
   }
 }
