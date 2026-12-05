@@ -1,20 +1,20 @@
 {
-  "version": "2.9.1",
+  "version": "2.10.0",
   "date": "2026-12-05",
-  "notes": "بطاقات الرئيسية متساوية الحجم، وخط فاصل واضح يعزل أزرار الشريط الجانبي الثابتة، وتصميم موحّد للقوائم المنسدلة وأشرطة التمرير وتحديد النص مع حركات خفيفة وسريعة.",
+  "notes": "قوائم بحث موحّدة وتقويم مخصّص لاختيار التاريخ، وزوايا دائرية موحّدة في كل الموقع، والإعدادات مقسّمة إلى أقسام فرعية مع بحث، وتصميم جديد للجوال بشريط سفلي وصفحة «المزيد».",
   "windows": {
-    "url": "https://jihadth4.github.io/daftari/2.9.1/Daftari-windows.zip",
-    "sha256": "ee658afb0fbb8bbd16844af073a9572b62585bbdfe5f2495f513c0ce08c75b1d",
-    "size": 4044534
+    "url": "https://jihadth4.github.io/daftari/2.10.0/Daftari-windows.zip",
+    "sha256": "57cdf1524e23614e40a847fd2e528c4fc5c800143852303a68c413985926f72c",
+    "size": 4054193
   },
   "android": {
-    "url": "https://jihadth4.github.io/daftari/2.9.1/Daftari.apk",
-    "sha256": "ebe7cd06367f5bb8dee72051ebc3e3e1505a1128600865bfc6cc3de38c2b65ee",
-    "size": 16977926,
-    "versionCode": 46
+    "url": "https://jihadth4.github.io/daftari/2.10.0/Daftari.apk",
+    "sha256": "ada24e355303d52f1d68e75ddeb01a666b3f6a7c989b58aaf47fe96940c98c95",
+    "size": 16986185,
+    "versionCode": 47
   },
   "sha256": {
-    "https://jihadth4.github.io/daftari/2.9.1/Daftari-windows.zip": "ee658afb0fbb8bbd16844af073a9572b62585bbdfe5f2495f513c0ce08c75b1d",
-    "https://jihadth4.github.io/daftari/2.9.1/Daftari.apk": "ebe7cd06367f5bb8dee72051ebc3e3e1505a1128600865bfc6cc3de38c2b65ee"
+    "https://jihadth4.github.io/daftari/2.10.0/Daftari-windows.zip": "57cdf1524e23614e40a847fd2e528c4fc5c800143852303a68c413985926f72c",
+    "https://jihadth4.github.io/daftari/2.10.0/Daftari.apk": "ada24e355303d52f1d68e75ddeb01a666b3f6a7c989b58aaf47fe96940c98c95"
   }
 }
