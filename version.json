@@ -1,20 +1,20 @@
 {
-  "version": "3.0.0",
+  "version": "3.1.0",
   "date": "2026-12-05",
-  "notes": "شاشة «صحة بياناتك» تخبرك بوضوح إن كان دفترك محمياً، ودليل مساعدة مدمج يعمل بلا إنترنت، وزر «أرسل مشكلتي لجهاد» (معلومات تقنية فقط)، وفتح الدفتر تلقائياً من آخر نسخة سليمة إن تلف الملف مع شرح ما حدث، وثيم شتوي مؤقت مع ثلج يمكن إزالته من الإعدادات.",
+  "notes": "بحث شامل في كل الأقسام بفلاتر (التاريخ، طريقة الدفع، النوع، المبلغ…)، ورقم مميز ثابت لكل حركة (القديمة والجديدة) يظهر في القوائم وملفات Excel، وعمود وفلتر طريقة الدفع مع بحث داخل كشف التاجر.",
   "windows": {
-    "url": "https://jihadth4.github.io/daftari/3.0.0/Daftari-windows.zip",
-    "sha256": "7a7734ff16604420206abb84991a9f21e10ff8b752f65e204916ba420482b53e",
-    "size": 4101759
+    "url": "https://jihadth4.github.io/daftari/3.1.0/Daftari-windows.zip",
+    "sha256": "38ee4b57829980098e8ba95a9a04ace83efcf1415ede2ee884548bdb7fda34ee",
+    "size": 4127456
   },
   "android": {
-    "url": "https://jihadth4.github.io/daftari/3.0.0/Daftari.apk",
-    "sha256": "b4dc85a65cb4bbbb6e5bad8475d11124bb3c68ccc14c062e497048dfc41a227b",
-    "size": 17210534,
-    "versionCode": 50
+    "url": "https://jihadth4.github.io/daftari/3.1.0/Daftari.apk",
+    "sha256": "f7bfaea75d7c3cce3b06634ae532c0566e36e9624acd48e9770a4eb3b3fa7e58",
+    "size": 17317096,
+    "versionCode": 51
   },
   "sha256": {
-    "https://jihadth4.github.io/daftari/3.0.0/Daftari-windows.zip": "7a7734ff16604420206abb84991a9f21e10ff8b752f65e204916ba420482b53e",
-    "https://jihadth4.github.io/daftari/3.0.0/Daftari.apk": "b4dc85a65cb4bbbb6e5bad8475d11124bb3c68ccc14c062e497048dfc41a227b"
+    "https://jihadth4.github.io/daftari/3.1.0/Daftari-windows.zip": "38ee4b57829980098e8ba95a9a04ace83efcf1415ede2ee884548bdb7fda34ee",
+    "https://jihadth4.github.io/daftari/3.1.0/Daftari.apk": "f7bfaea75d7c3cce3b06634ae532c0566e36e9624acd48e9770a4eb3b3fa7e58"
   }
 }
