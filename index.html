@@ -3,192 +3,387 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>دفتري - Daftari</title>
-<meta name="description" content="دفتري: تطبيق مجاني لإدارة الديون والمصاريف وسجل الماء، يعمل على الهاتف والحاسوب، وبياناتك مشفرة ومحفوظة على جهازك.">
+<title>دفتري - مصاريفك وديونك في مكان واحد، على الهاتف والحاسوب</title>
+<meta name="description" content="دفتري: تطبيق مجاني لإدارة المصاريف والديون وسجل الماء والكهرباء، لأندرويد وويندوز. بياناتك مشفرة ومحفوظة عندك، بلا إعلانات وبلا حسابات.">
 <meta property="og:title" content="دفتري - Daftari">
-<meta property="og:description" content="تطبيق مجاني لإدارة الديون والمصاريف وسجل الماء، لأندرويد وويندوز.">
+<meta property="og:description" content="مصاريفك وديونك وسجل الماء والكهرباء في مكان واحد. مجاني، مشفّر، بلا إعلانات.">
 <meta property="og:image" content="https://jihadth4.github.io/icon-512.png">
 <meta name="theme-color" content="#100e1b">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
+@font-face{font-family:Tajawal;font-weight:400;font-display:swap;src:url(assets/fonts/tajawal-arabic-400-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE80-FEFC}
+@font-face{font-family:Tajawal;font-weight:700;font-display:swap;src:url(assets/fonts/tajawal-arabic-700-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE80-FEFC}
+@font-face{font-family:Tajawal;font-weight:400;font-display:swap;src:url(assets/fonts/tajawal-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Tajawal;font-weight:700;font-display:swap;src:url(assets/fonts/tajawal-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 :root{
-  --bg:#f5f3fb;--bg2:#ece7f8;--card:#ffffff;--text:#1d1830;--muted:#6b6485;--line:#e3ddf2;
-  --accent:#e9a020;--accent-text:#1d1830;--win:#3a6fd8;--win-text:#fff;--ok:#1e9e6e;
-  --shadow:0 18px 50px rgba(58,42,122,.12),0 2px 6px rgba(58,42,122,.06);
+  --bg:#f6f4fc;--bg2:#ece7f8;--card:#fff;--card2:#f1edfa;--text:#1d1830;--muted:#675f82;--line:#e2dcf1;
+  --accent:#e9a020;--accent-t:#1d1830;--win:#3a6fd8;--ok:#14916a;--violet:#7a5cf0;--mint:#14b58a;
+  --shadow:0 24px 60px rgba(58,42,122,.16),0 2px 8px rgba(58,42,122,.06);--r:14px;--r-lg:22px;--r-xl:30px;
+  --glow1:rgba(233,160,32,.20);--glow2:rgba(122,92,240,.16);
 }
-@media (prefers-color-scheme:dark){
-  :root{
-    --bg:#100e1b;--bg2:#17132a;--card:#1b1730;--text:#eeeaf8;--muted:#a69fc0;--line:#2c2648;
-    --accent:#f5b544;--accent-text:#1a1426;--win:#4c84f0;--win-text:#fff;--ok:#4fd6a0;
-    --shadow:0 18px 50px rgba(0,0,0,.45);
-  }
-}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#100e1b;--bg2:#17132a;--card:#1b1730;--card2:#221c3b;--text:#efebf9;--muted:#a8a1c2;--line:#2d2749;
+  --accent:#f5b544;--accent-t:#1a1426;--win:#4c84f0;--ok:#4fd6a0;--violet:#b39dff;--mint:#3ddbb0;
+  --shadow:0 24px 60px rgba(0,0,0,.5);--glow1:rgba(245,181,68,.14);--glow2:rgba(179,157,255,.14);}}
 *{box-sizing:border-box}
-html,body{margin:0}
-body{
-  font-family:system-ui,"Segoe UI",Tahoma,"Noto Sans Arabic",sans-serif;
-  background:radial-gradient(1200px 600px at 50% -200px,var(--bg2),var(--bg));
-  color:var(--text);min-height:100vh;line-height:1.7;
-  display:flex;flex-direction:column;align-items:center;padding:48px 16px 24px;
-}
-.card{
-  background:var(--card);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);
-  width:100%;max-width:440px;padding:36px 28px 28px;text-align:center;
-}
-.logo{width:104px;height:104px;border-radius:24px;display:block;margin:0 auto 16px;box-shadow:0 10px 30px rgba(90,47,116,.35)}
-h1{font-size:32px;margin:0;letter-spacing:.5px}
-.latin{color:var(--muted);font-size:14px;direction:ltr;margin-top:-2px}
-.desc{color:var(--muted);margin:14px 0 22px;font-size:15.5px}
-.ver{display:inline-flex;gap:8px;align-items:center;font-size:13px;color:var(--muted);
-  background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:4px 12px;margin-bottom:20px}
-.ver b{color:var(--text);font-weight:600;direction:ltr}
-.btn{
-  display:flex;align-items:center;justify-content:center;gap:10px;width:100%;
-  text-decoration:none;font-weight:700;font-size:17px;border-radius:14px;padding:15px 18px;
-  transition:transform .12s ease,filter .12s ease;
-}
-.btn:hover{filter:brightness(1.06);transform:translateY(-1px)}
-.btn:active{transform:translateY(0)}
-.btn:focus-visible{outline:3px solid var(--text);outline-offset:3px}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;font-family:Tajawal,system-ui,"Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--text);line-height:1.75;font-size:16.5px;overflow-x:hidden}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.3;margin:0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* header */
+.top{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 82%,transparent);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:18px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:19px}
+.brand img{width:34px;height:34px;border-radius:10px}
+.nav{display:flex;gap:4px;margin-inline-start:auto}
+.nav a{text-decoration:none;color:var(--muted);font-size:15px;padding:7px 12px;border-radius:99px;transition:background .15s,color .15s}
+.nav a:hover{background:var(--card2);color:var(--text)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:inherit;font-weight:700;text-decoration:none;border:0;cursor:pointer;border-radius:var(--r);padding:13px 22px;transition:transform .14s,filter .14s,box-shadow .14s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.05)}
+.btn:active{transform:none}
+.btn:focus-visible,.nav a:focus-visible,summary:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
+.btn.sm{padding:8px 16px;font-size:14.5px;border-radius:99px;background:var(--accent);color:var(--accent-t)}
 .btn svg{width:22px;height:22px;flex:none}
-.android{background:var(--accent);color:var(--accent-text)}
-.windows{background:var(--win);color:var(--win-text);margin-top:12px}
-.count{font-size:13px;color:var(--muted);margin-top:6px;min-height:20px}
-.count svg{width:14px;height:14px;vertical-align:-2px;margin-inline-start:4px}
-.feats{list-style:none;padding:0;margin:24px 0 4px;text-align:right;display:grid;gap:10px}
-.feats li{display:flex;gap:10px;align-items:flex-start;font-size:14.5px}
-.feats svg{width:18px;height:18px;flex:none;color:var(--ok);margin-top:4px}
-details{margin-top:18px;text-align:right;border:1px solid var(--line);border-radius:14px;padding:4px 14px;background:var(--bg)}
+
+/* hero */
+.hero{position:relative;padding:56px 0 24px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-200px 0 auto 0;height:720px;background:radial-gradient(520px 380px at 80% 40%,var(--glow2),transparent 70%),radial-gradient(560px 380px at 20% 30%,var(--glow1),transparent 70%);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.02fr 1fr;gap:36px;align-items:center}
+.pill{display:inline-flex;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);background:var(--card);border:1px solid var(--line);border-radius:99px;padding:5px 14px}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px color-mix(in srgb,var(--ok) 25%,transparent)}
+h1{font-size:clamp(34px,5.4vw,56px);margin:18px 0 14px;letter-spacing:-.3px}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--accent),#ff7b9c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:18.5px;max-width:34em;margin:0 0 26px}
+.dls{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:520px}
+.dl{display:flex;flex-direction:column;gap:2px;text-decoration:none;border-radius:var(--r-lg);padding:16px 18px 14px;transition:transform .16s,box-shadow .16s;position:relative;overflow:hidden}
+.dl:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.dl.apk{background:var(--accent);color:var(--accent-t)}
+.dl.win{background:var(--win);color:#fff}
+.dl .row1{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px}
+.dl svg{width:26px;height:26px;flex:none}
+.dl small{font-size:13px;opacity:.82}
+.dl .cnt{margin-top:8px;padding-top:8px;border-top:1px solid color-mix(in srgb,currentColor 22%,transparent);font-size:13.5px;display:flex;align-items:center;gap:6px;min-height:34px}
+.dl .cnt b{font-size:17px}
+.note{margin:14px 0 0;font-size:13.5px;color:var(--muted);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.note a{color:var(--text)}
+
+/* devices */
+.stage{position:relative;height:540px}
+.laptop{position:absolute;inset-inline-start:0;top:56px;width:92%;filter:drop-shadow(0 30px 40px rgba(0,0,0,.35))}
+.laptop .scr{border:7px solid #2a2545;border-bottom-width:9px;border-radius:14px 14px 4px 4px;background:#000;overflow:hidden;aspect-ratio:1360/860}
+.laptop .scr img{width:100%;height:100%;object-fit:cover}
+.laptop .base{height:12px;margin:0 -3%;background:linear-gradient(#3a3460,#25203f);border-radius:0 0 14px 14px}
+.phone{position:absolute;inset-inline-end:0;bottom:0;width:230px;border:7px solid #2a2545;border-radius:36px;background:#000;overflow:hidden;box-shadow:0 30px 50px rgba(0,0,0,.45),0 0 0 1px #3a3460;aspect-ratio:390/844}
+.phone::after{content:"";position:absolute;top:8px;left:50%;transform:translateX(-50%);width:60px;height:16px;border-radius:99px;background:#000}
+.phone img{width:100%;height:100%;object-fit:cover}
+.float{animation:fl 7s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-8px)}}
+
+/* strip */
+.strip{padding:30px 0 10px}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px 20px;text-align:center}
+.stat b{display:block;font-size:30px;line-height:1.2;direction:ltr}
+.stat span{font-size:14px;color:var(--muted)}
+
+/* sections */
+section{padding:72px 0}
+.sh{text-align:center;max-width:640px;margin:0 auto 40px}
+.sh .kick{color:var(--accent);font-weight:700;font-size:14.5px;letter-spacing:.5px}
+.sh h2{font-size:clamp(27px,3.6vw,38px);margin:8px 0 10px}
+.sh p{color:var(--muted);margin:0}
+.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.f{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:24px;transition:transform .18s,box-shadow .18s,border-color .18s}
+.f:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:color-mix(in srgb,var(--c) 55%,var(--line))}
+.f .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;margin-bottom:14px;background:color-mix(in srgb,var(--c) 18%,transparent);color:var(--c)}
+.f .ic svg{width:24px;height:24px}
+.f h3{font-size:19px;margin-bottom:6px}
+.f p{margin:0;color:var(--muted);font-size:15.5px}
+
+/* gallery */
+.gal{background:linear-gradient(var(--bg2),var(--bg));border-block:1px solid var(--line)}
+.tabs{display:flex;justify-content:center;gap:8px;margin-bottom:30px}
+.tabs button{font:inherit;font-weight:700;border:1px solid var(--line);background:var(--card);color:var(--muted);padding:9px 22px;border-radius:99px;cursor:pointer;transition:all .15s}
+.tabs button[aria-selected=true]{background:var(--accent);color:var(--accent-t);border-color:transparent}
+.rail{display:flex;gap:22px;overflow-x:auto;padding:10px 20px 30px;scroll-snap-type:x mandatory;scrollbar-width:thin;justify-content:safe center}
+.rail figure{margin:0;flex:none;scroll-snap-align:center;text-align:center}
+.rail figcaption{margin-top:14px;font-weight:700;font-size:15.5px}
+.rail figcaption small{display:block;font-weight:400;color:var(--muted);font-size:13.5px}
+.rail .phone{position:relative;width:236px;inset:auto}
+.rail .lap{width:min(640px,82vw)}
+.rail .lap .scr{border:7px solid #2a2545;border-radius:14px;overflow:hidden;aspect-ratio:1360/860;background:#000;box-shadow:var(--shadow)}
+.rail .lap img{width:100%;height:100%;object-fit:cover}
+[hidden]{display:none!important}
+
+/* install */
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:var(--r-xl);padding:28px}
+.box h3{display:flex;align-items:center;gap:10px;font-size:21px;margin-bottom:16px}
+.box h3 svg{width:26px;height:26px}
+.box ol{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;gap:14px}
+.box li{counter-increment:s;display:flex;gap:12px;color:var(--muted);font-size:15.5px}
+.box li::before{content:counter(s);flex:none;width:28px;height:28px;border-radius:50%;background:var(--card2);color:var(--text);font-weight:700;font-size:14px;display:grid;place-items:center;margin-top:1px}
+.box code{direction:ltr;unicode-bidi:embed;font-size:13px;background:var(--card2);padding:1px 7px;border-radius:6px;color:var(--text)}
+
+/* trust + faq */
+.trust{display:grid;grid-template-columns:1fr 1.1fr;gap:34px;align-items:start}
+.trust h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:12px}
+.trust p{color:var(--muted);margin:0 0 14px}
+.checks{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
+.checks li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px}
+.checks svg{width:20px;height:20px;color:var(--ok);flex:none;margin-top:4px}
+details{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:4px 18px}
 details+details{margin-top:10px}
-summary{cursor:pointer;font-weight:600;padding:8px 0;font-size:14.5px}
-details ol{margin:4px 0 12px;padding-inline-start:20px;font-size:14px;color:var(--muted)}
-details code{direction:ltr;unicode-bidi:embed;font-size:12px;word-break:break-all;color:var(--text)}
-.links{margin-top:18px;font-size:14px}
-.links a{color:var(--muted)}
-footer{margin-top:28px;text-align:center;font-size:14px;color:var(--muted);max-width:440px}
-footer .by{color:var(--text);font-weight:600}
-footer .co{font-size:13px;margin-top:4px}
+summary{cursor:pointer;font-weight:700;padding:13px 0;list-style:none;display:flex;justify-content:space-between;gap:10px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:22px;color:var(--accent);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 14px;color:var(--muted);font-size:15.5px}
+.sums li{font-size:13px;word-break:break-all}
+.sums code{direction:ltr;unicode-bidi:embed;font-size:12px;color:var(--text)}
+
+/* final */
+.final{padding:30px 0 70px}
+.cta{background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 20%,var(--card)),color-mix(in srgb,var(--violet) 22%,var(--card)));border:1px solid var(--line);border-radius:var(--r-xl);padding:48px 28px;text-align:center}
+.cta h2{font-size:clamp(26px,3.6vw,38px);margin-bottom:10px}
+.cta p{color:var(--muted);margin:0 auto 24px;max-width:30em}
+.cta .dls{margin:0 auto;max-width:520px}
+footer{border-top:1px solid var(--line);padding:30px 0 40px;text-align:center;color:var(--muted);font-size:14.5px}
+footer .by{color:var(--text);font-weight:700}
+footer .links{margin-top:12px;display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
+
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:960px){
+  .hero .wrap{grid-template-columns:1fr;text-align:center}
+  .lead,.dls{margin-inline:auto}
+  .note{justify-content:center}
+  .stage{height:430px;max-width:560px;margin:10px auto 0;width:100%}
+  .phone{width:180px}
+  .feats{grid-template-columns:1fr 1fr}
+  .trust,.steps{grid-template-columns:1fr}
+  .strip .wrap{grid-template-columns:1fr 1fr}
+  .nav{display:none}
+  .top .btn.sm{margin-inline-start:auto}
+}
+@media (max-width:560px){
+  body{font-size:16px}
+  .dls{grid-template-columns:1fr}
+  .feats{grid-template-columns:1fr}
+  .stage{height:360px}
+  .phone{width:150px;border-width:5px;border-radius:28px}
+  section{padding:54px 0}
+  .stat b{font-size:25px}
+}
 </style>
 </head>
 <body>
-<main class="card">
-  <img class="logo" src="icon.svg" alt="شعار دفتري" width="104" height="104">
-  <h1>دفتري</h1>
-  <div class="latin">Daftari</div>
-  <p class="desc">تطبيق مجاني لإدارة المصاريف والديون وفواتير الكهرباء وسجل الماء في مكان واحد، تختار منها ما تحتاجه فقط، يعمل على الهاتف والحاسوب، وبياناتك مشفرة ومحفوظة على جهازك.</p>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="icon.svg" alt="" width="34" height="34">دفتري</a>
+    <nav class="nav" aria-label="أقسام الصفحة">
+      <a href="#features">المزايا</a><a href="#shots">لقطات الشاشة</a><a href="#install">التثبيت</a><a href="#faq">أسئلة شائعة</a>
+    </nav>
+    <a class="btn sm" href="#download">تنزيل</a>
+  </div>
+</header>
 
-  <div class="ver" id="ver" hidden>الإصدار <b id="vnum"></b><span id="vdate"></span></div>
+<main id="top">
+<section class="hero" style="padding-bottom:24px">
+  <div class="wrap">
+    <div>
+      <span class="pill"><i></i>مجاني بالكامل · بلا إعلانات · بلا حسابات</span>
+      <h1>مصاريفك وديونك<br>في <em>دفتر واحد</em> مرتب</h1>
+      <p class="lead">سجّل مشترياتك وديونك، وتابع راتبك ومصاريفك، وراقب فواتير الماء والكهرباء. على هاتفك وحاسوبك، وبياناتك مشفّرة ومحفوظة عندك.</p>
+      <div class="dls" id="download">
+        <a class="dl apk" id="dl-apk" href="daftari/2.10.1/Daftari.apk">
+          <span class="row1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2.5"/><path d="M11 18h2"/></svg>تنزيل لأندرويد</span>
+          <small><span class="v">الإصدار 2.10.1</span> · <span id="sz-apk">16.2 ميغابايت</span></small>
+          <span class="cnt" id="c-apk"></span>
+        </a>
+        <a class="dl win" id="dl-win" href="daftari/2.10.1/Daftari-windows.zip">
+          <span class="row1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>تنزيل لويندوز</span>
+          <small><span class="v">الإصدار 2.10.1</span> · <span id="sz-win">3.9 ميغابايت</span></small>
+          <span class="cnt" id="c-win"></span>
+        </a>
+      </div>
+      <p class="note"><span id="vdate"></span><a href="#install">طريقة التثبيت</a><a href="#sums">بصمات الملفات</a></p>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <div class="laptop float"><div class="scr"><img src="assets/img/wide-home.webp" alt="" width="1360" height="860"></div><div class="base"></div></div>
+      <div class="phone float" style="animation-delay:-3s"><img src="assets/img/phone-money.webp" alt="" width="520" height="1125"></div>
+    </div>
+  </div>
+</section>
 
-  <a class="btn android" id="dl-apk" href="daftari/1.5.1/Daftari.apk">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
-    تنزيل لأندرويد
-  </a>
-  <div class="count" id="c-apk"></div>
+<div class="strip"><div class="wrap">
+  <div class="stat rv"><b id="s-total">—</b><span>مرة تم التنزيل</span></div>
+  <div class="stat rv"><b>AES-256</b><span>تشفير لبياناتك على جهازك</span></div>
+  <div class="stat rv"><b>٢</b><span>نسختان: أندرويد وويندوز</span></div>
+  <div class="stat rv"><b>٠</b><span>إعلانات أو تتبّع أو حسابات</span></div>
+</div></div>
 
-  <a class="btn windows" id="dl-win" href="daftari/1.5.1/Daftari-windows.zip">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-    تنزيل لويندوز
-  </a>
-  <div class="count" id="c-win"></div>
+<section id="features">
+  <div class="wrap">
+    <div class="sh rv"><div class="kick">المزايا</div><h2>كل ما تحتاجه لتعرف أين تذهب أموالك</h2><p>اختر الأقسام التي تناسبك فقط، وأخفِ الباقي.</p></div>
+    <div class="feats">
+      <div class="f rv" style="--c:#f5b544"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.5-5h15L21 9M4 9v11h16V9M9 20v-6h6v6"/></svg></div><h3>الديون والتجار</h3><p>سجّل مشترياتك بالأصناف والأسعار، وادفع دفعات، واحصل على كشف حساب لكل تاجر أو شخص تشاركه واتساب.</p></div>
+      <div class="f rv" style="--c:#3ddbb0"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7zM3 7l2-3h12M17 14h.01"/></svg></div><h3>مصاريفي</h3><p>راتبك ومصاريفك بتصنيفات وميزانيات، وكم تستطيع أن تصرف يومياً حتى الراتب القادم، مع تقارير واضحة.</p></div>
+      <div class="f rv" style="--c:#5cc8ff"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></div><h3>سجل الماء والكهرباء</h3><p>تتبّع تعبئة الماء وفواتير الكهرباء بسعر كل موزّع وتاريخه، وتعرف المتبقي عليك لكل جهة.</p></div>
+      <div class="f rv" style="--c:#b39dff"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7M21 4v5h-5"/></svg></div><h3>متكررة وتذكيرات</h3><p>إيجار، اشتراك، قسط: يُسجَّل وحده في موعده، وتذكيرات تظهر في الرئيسية فلا تنسى شيئاً.</p></div>
+      <div class="f rv" style="--c:#ff7b9c"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><h3>خصوصية حقيقية</h3><p>التشفير على جهازك، وقفل بـPIN أو كلمة مرور، ومفتاح استرداد بيدك. لا نملك نسخة من بياناتك.</p></div>
+      <div class="f rv" style="--c:#f5b544"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="14" height="11" rx="2"/><rect x="16" y="8" width="6" height="12" rx="2"/></svg></div><h3>هاتف وحاسوب معاً</h3><p>زامن دفترك بين الهاتف واللابتوب، واحفظ نسخة احتياطية خارج الجهاز على Drive أو واتساب.</p></div>
+    </div>
+  </div>
+</section>
 
-  <ul class="feats">
-    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>دفتر الديون: مشترياتك ودفعاتك لدى كل تاجر، مع كشف حساب ورصيد واضح.</li>
-    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>مصاريفي: الراتب والمصاريف اليومية والميزانيات والتقارير.</li>
-    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>سجل الماء: تسجيل الماء ومتابعة حساباته.</li>
-    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>فواتير الكهرباء: سحبك الأسبوعي عند الموزّع مضروباً في سعر الكيلو تلقائياً، والدفعات بالمحفظة أو بنك فلسطين، وما تبقى عليك.</li>
-    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>أقسام حسب حاجتك: أخفِ ما لا تستخدمه دون أن تُحذف بياناته، وأضف سجلاتك الخاصة لأي شيء يُحسب بالكمية والسعر.</li>
-    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>مزامنة بين الهاتف والحاسوب برمز QR أو عبر Google Drive، مشفرة بكلمة مرورك، وتصدير إلى Excel.</li>
-    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>بلا إعلانات، وبلا حسابات، ولا يجمع أي بيانات.</li>
-  </ul>
+<section class="gal" id="shots">
+  <div class="wrap">
+    <div class="sh rv"><div class="kick">لقطات حقيقية</div><h2>هكذا يبدو التطبيق فعلاً</h2><p>بيانات تجريبية على النسختين.</p></div>
+    <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-t="p">الهاتف</button><button role="tab" aria-selected="false" data-t="d">الحاسوب</button></div>
+  </div>
+  <div class="rail" id="rail-p">
+    <figure><div class="phone"><img loading="lazy" src="assets/img/phone-home.webp" alt="الشاشة الرئيسية في دفتري على الهاتف" width="520" height="1125"></div><figcaption>الرئيسية<small>أقسامك في نظرة واحدة</small></figcaption></figure>
+    <figure><div class="phone"><img loading="lazy" src="assets/img/phone-money.webp" alt="شاشة مصاريفي" width="520" height="1125"></div><figcaption>مصاريفي<small>كم تستطيع أن تصرف اليوم</small></figcaption></figure>
+    <figure><div class="phone"><img loading="lazy" src="assets/img/phone-merchant.webp" alt="كشف حساب تاجر" width="520" height="1125"></div><figcaption>كشف التاجر<small>مشتريات ودفعات ورصيد</small></figcaption></figure>
+    <figure><div class="phone"><img loading="lazy" src="assets/img/phone-calendar.webp" alt="تقويم اختيار التاريخ" width="520" height="1125"></div><figcaption>اختيار التاريخ<small>تقويم مصمَّم للهاتف</small></figcaption></figure>
+    <figure><div class="phone"><img loading="lazy" src="assets/img/phone-settings.webp" alt="الإعدادات" width="520" height="1125"></div><figcaption>الإعدادات<small>أقسام فرعية وبحث</small></figcaption></figure>
+  </div>
+  <div class="rail" id="rail-d" hidden>
+    <figure class="lap"><div class="scr"><img loading="lazy" src="assets/img/wide-home.webp" alt="الرئيسية على الحاسوب" width="1360" height="860"></div><figcaption>الرئيسية<small>شريط جانبي ثابت وبطاقات متناسقة</small></figcaption></figure>
+    <figure class="lap"><div class="scr"><img loading="lazy" src="assets/img/wide-money.webp" alt="مصاريفي على الحاسوب" width="1360" height="860"></div><figcaption>مصاريفي<small>تسجيل سريع بضغطة على التصنيف</small></figcaption></figure>
+    <figure class="lap"><div class="scr"><img loading="lazy" src="assets/img/wide-merchant.webp" alt="كشف تاجر على الحاسوب" width="1360" height="860"></div><figcaption>كشف الحساب<small>فلترة بالفترة وتصدير Excel</small></figcaption></figure>
+  </div>
+</section>
 
-  <details>
-    <summary>طريقة التثبيت على أندرويد</summary>
-    <ol>
-      <li>اضغط «تنزيل لأندرويد» ثم افتح الملف <code>Daftari.apk</code>.</li>
-      <li>إذا طلب الهاتف ذلك، اسمح للمتصفح أو مدير الملفات بـ «تثبيت التطبيقات غير المعروفة».</li>
-      <li>إذا ظهر تنبيه Play Protect، اختر «مزيد من التفاصيل» ثم «التثبيت على أي حال».</li>
-      <li>للتحديث لاحقاً: من «الإعدادات ← حول دفتري ← فحص التحديثات»، أو نزّل الإصدار الجديد وثبّته فوق القديم، وتبقى بياناتك كما هي.</li>
-    </ol>
-  </details>
-  <details>
-    <summary>طريقة التثبيت على ويندوز</summary>
-    <ol>
-      <li>اضغط «تنزيل لويندوز» ثم فك ضغط الملف في مجلد دائم (مثل المستندات).</li>
-      <li>شغّل <code>Daftari.exe</code>. إذا ظهرت رسالة «Windows protected your PC» اختر «More info» ثم «Run anyway».</li>
-      <li>يحتاج التطبيق متصفح Microsoft Edge، وهو موجود مسبقاً في ويندوز 10 و11.</li>
-      <li>للتحديث لاحقاً: من «الإعدادات ← حول دفتري ← فحص التحديثات»، أو استبدل <code>Daftari.exe</code> بالنسخة الجديدة، وتبقى بياناتك كما هي.</li>
-    </ol>
-  </details>
-  <details id="sums" hidden>
-    <summary>التحقق من سلامة الملفات (SHA-256)</summary>
-    <ol id="sumlist"></ol>
-  </details>
+<section id="install">
+  <div class="wrap">
+    <div class="sh rv"><div class="kick">التثبيت</div><h2>جاهز خلال دقيقة</h2><p>لا يحتاج متجراً ولا حساباً.</p></div>
+    <div class="steps">
+      <div class="box rv"><h3><svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2.5"/><path d="M11 18h2"/></svg>على أندرويد</h3>
+        <ol><li>اضغط «تنزيل لأندرويد» ثم افتح الملف <code>Daftari.apk</code>.</li><li>اسمح للمتصفح أو مدير الملفات بـ«تثبيت التطبيقات غير المعروفة» إن طلب الهاتف.</li><li>إن ظهر تنبيه Play Protect فاختر «مزيد من التفاصيل» ثم «التثبيت على أي حال».</li><li>للتحديث: من الإعدادات ← حول والتحديث ← فحص التحديثات، وتبقى بياناتك كما هي.</li></ol></div>
+      <div class="box rv"><h3><svg viewBox="0 0 24 24" fill="none" stroke="var(--win)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>على ويندوز</h3>
+        <ol><li>اضغط «تنزيل لويندوز» ثم فك ضغط الملف في مجلد دائم مثل المستندات.</li><li>شغّل <code>Daftari.exe</code>. إن ظهرت «Windows protected your PC» فاختر «More info» ثم «Run anyway».</li><li>يحتاج متصفح Microsoft Edge وهو موجود في ويندوز 10 و11.</li><li>للتحديث: من الإعدادات ← حول والتحديث ← فحص التحديثات، وتبقى بياناتك كما هي.</li></ol></div>
+    </div>
+  </div>
+</section>
 
-  <div class="links"><a href="privacy.html">سياسة الخصوصية</a> · <a href="terms.html">شروط الاستخدام</a></div>
+<section id="faq" style="padding-top:20px">
+  <div class="wrap trust">
+    <div class="rv">
+      <div class="kick" style="color:var(--accent);font-weight:700;font-size:14.5px">بياناتك لك</div>
+      <h2>مصمَّم ليبقى دفترك سرّاً عندك</h2>
+      <p>الدفتر مشفّر على جهازك بمفتاح لا يغادره. لا نرى بياناتك، ولا نستطيع استرجاعها لك إن ضاع القفل والمفتاح، وهذا مقصود لحمايتك.</p>
+      <ul class="checks">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>احفظ مفتاح الاسترداد على ورقة بعيداً عن الجهاز.</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>احفظ نسخة احتياطية خارج الجهاز (Drive أو واتساب).</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>التحديثات موقّعة رقمياً فلا يُثبَّت إلا ما أصدرناه.</li>
+      </ul>
+    </div>
+    <div class="rv">
+      <details><summary>هل التطبيق مجاني حقاً؟</summary><p>نعم، مجاني بالكامل، بلا إعلانات ولا اشتراكات ولا حسابات.</p></details>
+      <details><summary>أين تُحفظ بياناتي؟</summary><p>على جهازك فقط، مشفّرة. المزامنة والنسخ الاحتياطي اختياريان وتتمان بنسخة مشفّرة أيضاً.</p></details>
+      <details><summary>نسيت كلمة المرور، ماذا أفعل؟</summary><p>استعمل مفتاح الاسترداد الذي أنشأته. إن فقدت كلمة المرور والمفتاح معاً فلا يمكن فتح الدفتر، لأنه لا توجد كلمة سر بديلة أو استرجاع عبر رسالة جوال. لذلك أنشئ المفتاح واحفظه من أول يوم.</p></details>
+      <details><summary>كيف أنقل دفتري إلى هاتف جديد؟</summary><p>احفظ نسخة خارج الجهاز، وفي الهاتف الجديد اختر «عندي نسخة احتياطية» وأدخل الملف ومفتاح الاسترداد.</p></details>
+      <details><summary>كيف أتأكد أن الملف سليم؟</summary><p>قارن بصمة SHA-256 للملف الذي نزّلته بالبصمات المنشورة أدناه.</p></details>
+      <details id="sums" class="sums"><summary>بصمات الملفات (SHA-256)</summary><ul id="sumlist" style="margin:0 0 14px;padding-inline-start:20px;color:var(--muted)"></ul></details>
+    </div>
+  </div>
+</section>
+
+<section class="final" style="padding-top:20px">
+  <div class="wrap"><div class="cta rv">
+    <h2>ابدأ بترتيب دفترك اليوم</h2>
+    <p>نزّل النسخة المناسبة لجهازك، وسجّل أول حركة خلال دقيقة.</p>
+    <div class="dls">
+      <a class="dl apk" id="dl-apk2" href="daftari/2.10.1/Daftari.apk"><span class="row1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2.5"/><path d="M11 18h2"/></svg>أندرويد</span><small class="v">الإصدار 2.10.1</small></a>
+      <a class="dl win" id="dl-win2" href="daftari/2.10.1/Daftari-windows.zip"><span class="row1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>ويندوز</span><small class="v">الإصدار 2.10.1</small></a>
+    </div>
+  </div></div>
+</section>
 </main>
 
 <footer>
-  <div class="by">تصميم وبرمجة/ جهاد زياد الثوابته</div>
-  <div class="co">بمساهمة كبيرة من Claude (Anthropic) في التصميم والبرمجة</div>
+  <div class="wrap">
+    <div class="by">تصميم وبرمجة/ جهاد زياد الثوابته</div>
+    <div>بمساهمة كبيرة من Claude (Anthropic) في التصميم والبرمجة</div>
+    <div class="links"><a href="privacy.html">سياسة الخصوصية</a><a href="terms.html">شروط الاستخدام</a></div>
+  </div>
 </footer>
 
 <script>
 (function () {
   'use strict';
   var REPO = 'jihadTH4/jihadTH4.github.io';
-  var fmt = function (n) { try { return n.toLocaleString('ar'); } catch (e) { return String(n); } };
-  var dl = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>';
+  var $ = function (id) { return document.getElementById(id); };
+  var fmt = function (n) { try { return n.toLocaleString('ar-EG'); } catch (e) { return String(n); } };
+  var mb = function (b) { return (b / 1048576).toFixed(1).replace('.', '٫') + ' ميغابايت'; };
+  var dlIc = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>';
 
-  // version.json: الإصدار الحالي وتاريخه، وبصمات الملفات إن وُجدت
-  fetch('version.json?t=' + Date.now(), { cache: 'no-store' })
-    .then(function (r) { return r.ok ? r.json() : null; })
-    .then(function (v) {
-      if (!v || !v.version) return;
-      document.getElementById('vnum').textContent = v.version;
-      if (v.date) document.getElementById('vdate').textContent = ' · ' + v.date;
-      document.getElementById('ver').hidden = false;
-      // download this exact release (not "latest", which another app in the
-      // same repository could take over)
-      var ok = function (u) {
-        return typeof u === 'string' && (u.indexOf('https://github.com/' + REPO + '/releases/download/') === 0 || u.indexOf('https://jihadth4.github.io/daftari/') === 0);
-      };
-      if (v.android && ok(v.android.url)) document.getElementById('dl-apk').href = v.android.url;
-      if (v.windows && ok(v.windows.url)) document.getElementById('dl-win').href = v.windows.url;
-      if (v.sha256) {
-        var ol = document.getElementById('sumlist');
-        Object.keys(v.sha256).forEach(function (name) {
-          var li = document.createElement('li');
-          li.textContent = name + ': ';
-          var c = document.createElement('code');
-          c.textContent = v.sha256[name];
-          li.appendChild(c);
-          ol.appendChild(li);
-        });
-        if (ol.children.length) document.getElementById('sums').hidden = false;
-      }
-    })
-    .catch(function () {});
+  function countUp(el, to) {
+    if (!to) return;
+    var t0 = null, d = 900;
+    function tick(t) { if (t0 === null) t0 = t; var k = Math.min(1, (t - t0) / d); el.textContent = fmt(Math.round(to * (1 - Math.pow(1 - k, 3)))); if (k < 1) requestAnimationFrame(tick); }
+    requestAnimationFrame(tick);
+  }
+  window.dfSetCounts = function (apk, win) {
+    if (apk) { $('c-apk').innerHTML = dlIc + '<b id="n-apk">0</b> تنزيل'; countUp($('n-apk'), apk); }
+    if (win) { $('c-win').innerHTML = dlIc + '<b id="n-win">0</b> تنزيل'; countUp($('n-win'), win); }
+    if (apk || win) countUp($('s-total'), apk + win);
+  };
 
-  // عدد التنزيلات من GitHub Releases (مجموع كل الإصدارات). يختفي إذا تعذر الجلب.
-  fetch('https://api.github.com/repos/' + REPO + '/releases?per_page=100')
-    .then(function (r) { return r.ok ? r.json() : null; })
-    .then(function (rels) {
-      if (!Array.isArray(rels)) return;
-      var apk = 0, win = 0;
-      rels.forEach(function (rel) {
-        (rel.assets || []).forEach(function (a) {
-          var n = (a.name || '').toLowerCase();
-          // only Daftari's own files (the same repository hosts other apps)
-          if (n === 'daftari.apk') apk += a.download_count || 0;
-          else if (n === 'daftari-windows.zip') win += a.download_count || 0;
-        });
-      });
-      if (apk) document.getElementById('c-apk').innerHTML = dl + ' ' + fmt(apk) + ' تنزيل';
-      if (win) document.getElementById('c-win').innerHTML = dl + ' ' + fmt(win) + ' تنزيل';
-    })
-    .catch(function () {});
+  fetch('version.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (v) {
+    if (!v || !v.version) return;
+    document.querySelectorAll('.v').forEach(function (e) { e.textContent = 'الإصدار ' + v.version; });
+    if (v.date) $('vdate').textContent = 'آخر تحديث: ' + v.date;
+    var base = 'daftari/' + v.version + '/';
+    $('dl-apk').href = $('dl-apk2').href = base + 'Daftari.apk'; $('dl-win').href = $('dl-win2').href = base + 'Daftari-windows.zip';
+    if (v.android && v.android.size) $('sz-apk').textContent = mb(v.android.size);
+    if (v.windows && v.windows.size) $('sz-win').textContent = mb(v.windows.size);
+    window.dfVersion = v.version;
+    if (v.sha256) {
+      var ol = $('sumlist');
+      Object.keys(v.sha256).forEach(function (name) { var li = document.createElement('li'); li.textContent = name.split('/').slice(-2).join('/') + ': '; var c = document.createElement('code'); c.textContent = v.sha256[name]; li.appendChild(c); ol.appendChild(li); });
+    }
+  }).catch(function () {});
+
+  // download counters: GitHub counts the downloads of release assets. The buttons point at the
+  // current version's release (so its downloads are counted) and the totals show once it exists.
+  fetch('https://api.github.com/repos/' + REPO + '/releases?per_page=100').then(function (r) { return r.ok ? r.json() : null; }).then(function (rels) {
+    if (!Array.isArray(rels)) return;
+    var apk = 0, win = 0, cur = null;
+    rels.forEach(function (rel) { (rel.assets || []).forEach(function (a) { var n = (a.name || '').toLowerCase(); if (n === 'daftari.apk') apk += a.download_count || 0; else if (n === 'daftari-windows.zip') win += a.download_count || 0; }); });
+    var wait = setInterval(function () {
+      if (!window.dfVersion) return; clearInterval(wait);
+      rels.forEach(function (rel) { if (rel.tag_name === 'daftari-v' + window.dfVersion) cur = rel; });
+      if (!cur) return;
+      (cur.assets || []).forEach(function (a) { var n = (a.name || '').toLowerCase(); if (n === 'daftari.apk') $('dl-apk').href = $('dl-apk2').href = a.browser_download_url; else if (n === 'daftari-windows.zip') $('dl-win').href = $('dl-win2').href = a.browser_download_url; });
+      window.dfSetCounts(apk, win);
+    }, 150);
+    setTimeout(function () { clearInterval(wait); }, 8000);
+  }).catch(function () {});
+
+  // gallery tabs
+  document.querySelectorAll('.tabs button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      document.querySelectorAll('.tabs button').forEach(function (x) { x.setAttribute('aria-selected', x === b ? 'true' : 'false'); });
+      $('rail-p').hidden = b.dataset.t !== 'p'; $('rail-d').hidden = b.dataset.t !== 'd';
+    });
+  });
+  // reveal on scroll
+  var els = document.querySelectorAll('.rv');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: .12 });
+    els.forEach(function (e) { io.observe(e); });
+  } else els.forEach(function (e) { e.classList.add('in'); });
 })();
 </script>
 </body>
