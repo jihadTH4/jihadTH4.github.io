@@ -1,20 +1,20 @@
 {
-  "version": "2.9.0",
-  "date": "2026-12-04",
-  "notes": "حذف ملف دين أو شخص أو تاجر بالكامل مع حركاته (بعد تأكيد، ويمكن استرجاعه من السلة)، وقسم جديد «الصناديق» للضيافة والمبالغ المعطاة لك لتصرفها: صرف بالأصناف والكميات والأسعار مع المتبقي، أو دفع من جيبك فيظهر في الديون كمبلغ لك عند الجهة.",
+  "version": "2.9.1",
+  "date": "2026-12-05",
+  "notes": "بطاقات الرئيسية متساوية الحجم، وخط فاصل واضح يعزل أزرار الشريط الجانبي الثابتة، وتصميم موحّد للقوائم المنسدلة وأشرطة التمرير وتحديد النص مع حركات خفيفة وسريعة.",
   "windows": {
-    "url": "https://jihadth4.github.io/daftari/2.9.0/Daftari-windows.zip",
-    "sha256": "607ded0d3c754f6032548c783224275c6f676ae0312960e483ffd7a3650cc3d5",
-    "size": 4042823
+    "url": "https://jihadth4.github.io/daftari/2.9.1/Daftari-windows.zip",
+    "sha256": "ee658afb0fbb8bbd16844af073a9572b62585bbdfe5f2495f513c0ce08c75b1d",
+    "size": 4044534
   },
   "android": {
-    "url": "https://jihadth4.github.io/daftari/2.9.0/Daftari.apk",
-    "sha256": "d01b57ae84559bc48f0c333fe3df38a981150b25217dcf584422a2bad0342c71",
+    "url": "https://jihadth4.github.io/daftari/2.9.1/Daftari.apk",
+    "sha256": "ebe7cd06367f5bb8dee72051ebc3e3e1505a1128600865bfc6cc3de38c2b65ee",
     "size": 16977926,
-    "versionCode": 45
+    "versionCode": 46
   },
   "sha256": {
-    "https://jihadth4.github.io/daftari/2.9.0/Daftari-windows.zip": "607ded0d3c754f6032548c783224275c6f676ae0312960e483ffd7a3650cc3d5",
-    "https://jihadth4.github.io/daftari/2.9.0/Daftari.apk": "d01b57ae84559bc48f0c333fe3df38a981150b25217dcf584422a2bad0342c71"
+    "https://jihadth4.github.io/daftari/2.9.1/Daftari-windows.zip": "ee658afb0fbb8bbd16844af073a9572b62585bbdfe5f2495f513c0ce08c75b1d",
+    "https://jihadth4.github.io/daftari/2.9.1/Daftari.apk": "ebe7cd06367f5bb8dee72051ebc3e3e1505a1128600865bfc6cc3de38c2b65ee"
   }
 }
