@@ -1,20 +1,20 @@
 {
-  "version": "2.11.0",
+  "version": "3.0.0",
   "date": "2026-12-05",
-  "notes": "واجهة إنجليزية كاملة (من الإعدادات أو شاشة الدخول)، وتذكير يومي وودجت «إضافة مصروف» على أندرويد، وفتح الدفتر بالبصمة (اختياري ويبقى PIN بديلاً)، وتقرير PDF، وأزرار للمصروفات المتكررة، واختبار النسخة الاحتياطية، ومفتاح الاسترداد عند الإنشاء.",
+  "notes": "شاشة «صحة بياناتك» تخبرك بوضوح إن كان دفترك محمياً، ودليل مساعدة مدمج يعمل بلا إنترنت، وزر «أرسل مشكلتي لجهاد» (معلومات تقنية فقط)، وفتح الدفتر تلقائياً من آخر نسخة سليمة إن تلف الملف مع شرح ما حدث، وثيم شتوي مؤقت مع ثلج يمكن إزالته من الإعدادات.",
   "windows": {
-    "url": "https://jihadth4.github.io/daftari/2.11.0/Daftari-windows.zip",
-    "sha256": "9e620df1c474fab54dabc7e56c1dcf9753ac90a15ce4ecd623f727f1d5c8e4dd",
-    "size": 4111446
+    "url": "https://jihadth4.github.io/daftari/3.0.0/Daftari-windows.zip",
+    "sha256": "7a7734ff16604420206abb84991a9f21e10ff8b752f65e204916ba420482b53e",
+    "size": 4101759
   },
   "android": {
-    "url": "https://jihadth4.github.io/daftari/2.11.0/Daftari.apk",
-    "sha256": "12a8b1a203687c0a69eee19a297870d284cca505391d6bda012765d1579bc3b3",
-    "size": 17189988,
-    "versionCode": 49
+    "url": "https://jihadth4.github.io/daftari/3.0.0/Daftari.apk",
+    "sha256": "b4dc85a65cb4bbbb6e5bad8475d11124bb3c68ccc14c062e497048dfc41a227b",
+    "size": 17210534,
+    "versionCode": 50
   },
   "sha256": {
-    "https://jihadth4.github.io/daftari/2.11.0/Daftari-windows.zip": "9e620df1c474fab54dabc7e56c1dcf9753ac90a15ce4ecd623f727f1d5c8e4dd",
-    "https://jihadth4.github.io/daftari/2.11.0/Daftari.apk": "12a8b1a203687c0a69eee19a297870d284cca505391d6bda012765d1579bc3b3"
+    "https://jihadth4.github.io/daftari/3.0.0/Daftari-windows.zip": "7a7734ff16604420206abb84991a9f21e10ff8b752f65e204916ba420482b53e",
+    "https://jihadth4.github.io/daftari/3.0.0/Daftari.apk": "b4dc85a65cb4bbbb6e5bad8475d11124bb3c68ccc14c062e497048dfc41a227b"
   }
 }
