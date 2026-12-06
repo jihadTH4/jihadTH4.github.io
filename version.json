@@ -1,20 +1,20 @@
 {
-  "version": "3.1.1",
+  "version": "3.1.2",
   "date": "2026-12-06",
-  "notes": "تحسين عرض رقم الحركة: عمود مستقل أنيق في الجداول على الشاشات الكبيرة وشارة صغيرة في المصاريف، وإظهار الأرقام في سجلات الكهرباء بعد كل عملية.",
+  "notes": "السجلات تتسع للنافذة دون تمرير أفقي، وزر لإخفاء الشريط الجانبي وإظهاره بحركة سلسة.",
   "windows": {
-    "url": "https://jihadth4.github.io/daftari/3.1.1/Daftari-windows.zip",
-    "sha256": "5fcaeb8be8806943000b83f5a735f8256eaf4da2372bb5bfc57accd5c79e0200",
-    "size": 4127582
+    "url": "https://jihadth4.github.io/daftari/3.1.2/Daftari-windows.zip",
+    "sha256": "245982e420e2463e1241e7021ecd3fd25b0f2fdbadd0502f1de504a1890fdc3f",
+    "size": 4129458
   },
   "android": {
-    "url": "https://jihadth4.github.io/daftari/3.1.1/Daftari.apk",
-    "sha256": "884a8b7e9918b4f873df62c859f8b77cf45fea74521c189e9093a6b2669a551f",
+    "url": "https://jihadth4.github.io/daftari/3.1.2/Daftari.apk",
+    "sha256": "fbb7c1a896cf152644228e66cc241d29bfb291ac523ee2fa7d17f9e4a4b69860",
     "size": 17317096,
-    "versionCode": 52
+    "versionCode": 53
   },
   "sha256": {
-    "https://jihadth4.github.io/daftari/3.1.1/Daftari-windows.zip": "5fcaeb8be8806943000b83f5a735f8256eaf4da2372bb5bfc57accd5c79e0200",
-    "https://jihadth4.github.io/daftari/3.1.1/Daftari.apk": "884a8b7e9918b4f873df62c859f8b77cf45fea74521c189e9093a6b2669a551f"
+    "https://jihadth4.github.io/daftari/3.1.2/Daftari-windows.zip": "245982e420e2463e1241e7021ecd3fd25b0f2fdbadd0502f1de504a1890fdc3f",
+    "https://jihadth4.github.io/daftari/3.1.2/Daftari.apk": "fbb7c1a896cf152644228e66cc241d29bfb291ac523ee2fa7d17f9e4a4b69860"
   }
 }
