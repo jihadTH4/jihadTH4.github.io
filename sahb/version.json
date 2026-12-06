@@ -1,0 +1,11 @@
+{
+  "version": "0.1.0",
+  "date": "2026-12-06",
+  "notes": "أول إصدار من «سجل السحب»: تسجيل سحوبات البطاقات (الاسم والبنك والمبلغ والوقت)، سجل لكل يوم، تعديل وحذف بتأكيد، وتصدير Excel وPDF مع مشاركتها، بمظهر فاتح وداكن.",
+  "android": {
+    "url": "https://github.com/jihadTH4/jihadTH4.github.io/releases/download/sahb-v0.1.0/Sahb.apk",
+    "sha256": "b12f9dfc961b68b66821a5736532afd3609f11dc902d1e0f49c2bea3d0523315",
+    "size": 1756338,
+    "versionCode": 4
+  }
+}
