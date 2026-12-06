@@ -1,20 +1,20 @@
 {
-  "version": "3.1.0",
-  "date": "2026-12-05",
-  "notes": "بحث شامل في كل الأقسام بفلاتر (التاريخ، طريقة الدفع، النوع، المبلغ…)، ورقم مميز ثابت لكل حركة (القديمة والجديدة) يظهر في القوائم وملفات Excel، وعمود وفلتر طريقة الدفع مع بحث داخل كشف التاجر.",
+  "version": "3.1.1",
+  "date": "2026-12-06",
+  "notes": "تحسين عرض رقم الحركة: عمود مستقل أنيق في الجداول على الشاشات الكبيرة وشارة صغيرة في المصاريف، وإظهار الأرقام في سجلات الكهرباء بعد كل عملية.",
   "windows": {
-    "url": "https://jihadth4.github.io/daftari/3.1.0/Daftari-windows.zip",
-    "sha256": "38ee4b57829980098e8ba95a9a04ace83efcf1415ede2ee884548bdb7fda34ee",
-    "size": 4127456
+    "url": "https://jihadth4.github.io/daftari/3.1.1/Daftari-windows.zip",
+    "sha256": "5fcaeb8be8806943000b83f5a735f8256eaf4da2372bb5bfc57accd5c79e0200",
+    "size": 4127582
   },
   "android": {
-    "url": "https://jihadth4.github.io/daftari/3.1.0/Daftari.apk",
-    "sha256": "f7bfaea75d7c3cce3b06634ae532c0566e36e9624acd48e9770a4eb3b3fa7e58",
+    "url": "https://jihadth4.github.io/daftari/3.1.1/Daftari.apk",
+    "sha256": "884a8b7e9918b4f873df62c859f8b77cf45fea74521c189e9093a6b2669a551f",
     "size": 17317096,
-    "versionCode": 51
+    "versionCode": 52
   },
   "sha256": {
-    "https://jihadth4.github.io/daftari/3.1.0/Daftari-windows.zip": "38ee4b57829980098e8ba95a9a04ace83efcf1415ede2ee884548bdb7fda34ee",
-    "https://jihadth4.github.io/daftari/3.1.0/Daftari.apk": "f7bfaea75d7c3cce3b06634ae532c0566e36e9624acd48e9770a4eb3b3fa7e58"
+    "https://jihadth4.github.io/daftari/3.1.1/Daftari-windows.zip": "5fcaeb8be8806943000b83f5a735f8256eaf4da2372bb5bfc57accd5c79e0200",
+    "https://jihadth4.github.io/daftari/3.1.1/Daftari.apk": "884a8b7e9918b4f873df62c859f8b77cf45fea74521c189e9093a6b2669a551f"
   }
 }
