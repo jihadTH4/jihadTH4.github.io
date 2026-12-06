@@ -75,10 +75,13 @@ footer{margin-top:46px;color:var(--muted);font-size:13px;text-align:center}
 </header>
 
 <div class="dl">
-  <a href="https://github.com/jihadTH4/jihadTH4.github.io/releases/download/sahb-v0.1.0/Sahb.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg>تنزيل لأندرويد</a>
+  <a href="https://github.com/jihadTH4/jihadTH4.github.io/releases/download/sahb-v0.2.0/Sahb.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg>تنزيل لأندرويد</a>
 </div>
-<div class="ver">الإصدار 0.1.0 · 6 كانون الأول 2026 · 1.7 ميغابايت</div>
-<p class="notes">أول إصدار من «سجل السحب»: تسجيل سحوبات البطاقات (الاسم والبنك والمبلغ والوقت)، سجل لكل يوم، تعديل وحذف بتأكيد، وتصدير Excel وPDF مع مشاركتها، بمظهر فاتح وداكن.</p>
+<div class="ver">الإصدار 0.2.0 · 6 كانون الأول 2026 · 1.7 ميغابايت</div>
+<p class="notes">- إصلاح كتابة الوقت: صار `10.33` أو `1033` أو `930` يتحول تلقائياً إلى 10:33 و10:33 و9:30.
+- قائمة الأسماء المحفوظة صارت تظهر تحت الخانة كأزرار صغيرة فلا تغطي ما تكتبه.
+- العملة تُختار لكل سحب بنقرة واحدة داخل النموذج (شيكل، دولار، دينار، يورو) وتبقى مختارة للسحب التالي. المجاميع تُحسب لكل عملة على حدة بلا خلط، وتظهر كذلك في Excel وPDF.
+- خانة ملاحظات اختيارية أسفل النموذج، تظهر في القائمة وفي Excel وPDF.</p>
 
 <div class="shots" aria-label="لقطات من التطبيق">
   <img class="d" src="img/day-dark.webp" alt="شاشة اليوم" loading="lazy">
@@ -113,9 +116,9 @@ footer{margin-top:46px;color:var(--muted);font-size:13px;text-align:center}
 <details><summary>كيف يصلني التحديث؟</summary><p>يتحقق التطبيق عند فتحه من وجود إصدار جديد، ويعرض لك زر «تحديث». ولا يُقبل أي تحديث إلا إذا كانت معلوماته موقّعة رقمياً من المطوّر وكان الملف موقّعاً بنفس مفتاح التطبيق المثبّت. وتؤكد أنت التثبيت في نافذة أندرويد.</p></details>
 <details><summary>هل أخسر بياناتي إذا غيّرت الجوال؟</summary><p>البيانات في جوالك فقط. من الإعدادات ← «حفظ نسخة احتياطية» تحصل على ملف تحفظه حيث شئت، وتستعيده في الجوال الجديد من «استعادة من نسخة».</p></details>
 <details><summary>هل يعمل بلا إنترنت؟</summary><p>نعم، كل شيء يعمل بلا إنترنت. الإنترنت للتحديث فقط.</p></details>
-<details><summary>كيف أتحقق من سلامة الملف؟</summary><p>بصمة SHA-256 للملف المنشور:</p><div class="sha">b12f9dfc961b68b66821a5736532afd3609f11dc902d1e0f49c2bea3d0523315</div></details>
+<details><summary>كيف أتحقق من سلامة الملف؟</summary><p>بصمة SHA-256 للملف المنشور:</p><div class="sha">bf7008f62dab450215cf638dfbf60031f6d4afc16c8900446d0d4fb9735ed1a8</div></details>
 
-<footer>سجل السحب · الإصدار 0.1.0</footer>
+<footer>سجل السحب · الإصدار 0.2.0</footer>
 </div>
 <script>
 (function () {
