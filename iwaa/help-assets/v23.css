@@ -1,0 +1,124 @@
+/* v2.3 — embedded ornaments (top-bar ends, dashboard cards), the look settings
+   (themes, ornament sets, fonts, text size), log search, quality list fix.
+   Sizes are in rem so that they follow the text-size preference. */
+
+/* ---- ornaments at both ends of the top bar: 5 cm each, flat, faded into the bar ---- */
+.topbar::before, .topbar::after {
+  content: ""; position: absolute; top: 0; bottom: 0; width: 5cm; z-index: -1; pointer-events: none;
+  background: var(--orn); opacity: .3;
+  -webkit-mask: var(--band-mask) repeat-x center / auto 1.5rem, linear-gradient(var(--fade), #000 30%, transparent 100%);
+  mask: var(--band-mask) repeat-x center / auto 1.5rem, linear-gradient(var(--fade), #000 30%, transparent 100%);
+  -webkit-mask-composite: source-in; mask-composite: intersect;
+}
+.topbar::before { right: 0; --fade: to left; }
+.topbar::after { left: 0; --fade: to right; }
+:root[data-theme="light"] .topbar::before, :root[data-theme="light"] .topbar::after { opacity: .34; }
+@media (max-width: 760px) { .topbar::before, .topbar::after { display: none; } }
+/* on wide screens the two 5 cm ornament zones are real space of the bar, so the controls never cover them */
+@media (min-width: 1500px) { .topbar { padding-inline: calc(5cm + .5rem); } }
+
+/* ---- dashboard cards: a flat ornament medallion instead of the coloured circle ---- */
+.stat { position: relative; overflow: hidden; background-image: none; isolation: isolate; }
+.stat::after { /* a faint woven corner */
+  content: ""; position: absolute; inset: auto auto 0 0; width: 8rem; height: 100%; z-index: -1; pointer-events: none;
+  background: var(--accent); opacity: .13;
+  -webkit-mask: var(--pat-mask) 0 100% / 2.25rem auto, radial-gradient(circle at 0 100%, #000, transparent 72%);
+  mask: var(--pat-mask) 0 100% / 2.25rem auto, radial-gradient(circle at 0 100%, #000, transparent 72%);
+  -webkit-mask-composite: source-in; mask-composite: intersect;
+}
+.stat .si, .stat .si.ok, .stat .si.warn, .stat .si.info {
+  position: relative; width: 3.5rem; height: 3.5rem; flex: none; background: none; border-radius: 0; display: grid; place-items: center;
+}
+.stat .si { color: var(--accent); }
+.stat .si.ok { color: var(--ok); }
+.stat .si.warn { color: var(--gold); }
+.stat .si.info { color: var(--info); }
+.stat .si::before {
+  content: ""; position: absolute; inset: 0; background: currentColor; opacity: .26;
+  -webkit-mask: var(--medal-mask) center / contain no-repeat; mask: var(--medal-mask) center / contain no-repeat;
+}
+.stat .si .ic { position: relative; width: 1.45rem; height: 1.45rem; filter: drop-shadow(0 0 .25rem color-mix(in srgb, var(--bg) 70%, transparent)); }
+
+/* ---- other ornament sets: the palm pieces are shown only by the palm set ---- */
+:root[data-orn]:not([data-orn="palm"]) .orn-row,
+:root[data-orn]:not([data-orn="palm"]) .orn-sprig,
+:root[data-orn]:not([data-orn="palm"]) .auth::before,
+:root[data-orn]:not([data-orn="palm"]) .auth::after { display: none; }
+:root[data-orn]:not([data-orn="palm"]) .hero2::after {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: #fff; opacity: .13;
+  -webkit-mask: var(--pat-mask) 0 0 / 2.5rem auto, linear-gradient(to right, #000, transparent 78%);
+  mask: var(--pat-mask) 0 0 / 2.5rem auto, linear-gradient(to right, #000, transparent 78%);
+  -webkit-mask-composite: source-in; mask-composite: intersect;
+}
+:root[data-orn]:not([data-orn="palm"]) .sidebar::after {
+  inset: auto 0 0 0; width: auto; height: 45%; opacity: .1;
+  -webkit-mask: var(--pat-mask) 0 100% / 2.25rem auto, linear-gradient(to top, #000, transparent);
+  mask: var(--pat-mask) 0 100% / 2.25rem auto, linear-gradient(to top, #000, transparent);
+  -webkit-mask-composite: source-in; mask-composite: intersect;
+}
+/* no ornaments at all */
+:root[data-orn="none"] .orn-row, :root[data-orn="none"] .orn-sprig,
+:root[data-orn="none"] .topbar::before, :root[data-orn="none"] .topbar::after,
+:root[data-orn="none"] .stat::after, :root[data-orn="none"] .stat .si::before,
+:root[data-orn="none"] .sidebar::after, :root[data-orn="none"] .hero2::after,
+:root[data-orn="none"] .auth::before, :root[data-orn="none"] .auth::after { display: none !important; }
+:root[data-orn="none"] .stat .si { width: 2.75rem; height: 2.75rem; border-radius: .75rem; background: color-mix(in srgb, currentColor 14%, transparent); }
+
+/* ---- look settings ---- */
+.look-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); gap: .625rem; }
+.look-tiles.small { grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr)); }
+.look-tile {
+  position: relative; display: flex; flex-direction: column; align-items: center; gap: .25rem; padding: .625rem .5rem; cursor: pointer;
+  border: 1px solid var(--border); border-radius: var(--r-md); background: var(--surface2); color: var(--text2); font: inherit; text-align: center;
+}
+.look-tile:hover { border-color: var(--border2); }
+.look-tile.on { border-color: var(--accent); background: var(--accent-soft); color: var(--text); }
+.look-tile .lt-n { font-weight: 600; font-size: .8125rem; }
+.look-tile .lt-s { font-size: .6875rem; color: var(--muted); }
+.look-tile .lt-ck { position: absolute; top: .375rem; left: .375rem; color: var(--accent); display: inline-flex; }
+.look-tile .lt-ck .ic { width: 1rem; height: 1rem; }
+.lt-vis {
+  position: relative; display: grid; place-items: center; width: 100%; height: 3.75rem; border-radius: .625rem; overflow: hidden;
+  background: color-mix(in srgb, var(--pc, var(--accent)) 14%, var(--bg2)); color: var(--pc, var(--accent));
+}
+.lt-vis b { position: absolute; bottom: .25rem; right: .5rem; font-size: .9375rem; color: var(--text); }
+.orn-prev[data-o="none"] { -webkit-mask: none; mask: none; background: none; border: 1px dashed var(--border2); border-radius: .625rem; }
+.orn-prev { display: block; width: 2.75rem; height: 2.75rem; background: currentColor; opacity: .85;
+  -webkit-mask: var(--medal-mask) center / contain no-repeat; mask: var(--medal-mask) center / contain no-repeat; }
+.lt-vis .orn-prev { color: var(--pc, var(--accent)); }
+.lt-vis b + .orn-prev, .lt-vis .orn-prev:first-child { margin-inline-start: 0; }
+.orn-none { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border: 1px dashed var(--border2); border-radius: .625rem; color: var(--muted); }
+.font-list { display: flex; flex-direction: column; gap: .375rem; }
+.font-row {
+  display: flex; align-items: center; gap: .75rem; padding: .5rem .75rem; border: 1px solid var(--border); border-radius: var(--r-md);
+  background: var(--surface2); color: var(--text); cursor: pointer; font: inherit; text-align: right;
+}
+.font-row:hover { border-color: var(--border2); }
+.font-row.on { border-color: var(--accent); background: var(--accent-soft); }
+.font-row .fr-n { font-size: .75rem; color: var(--muted); min-width: 8.5rem; font-family: var(--font); }
+.font-row .fr-s { flex: 1; font-size: 1.0625rem; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.font-row .ic { color: var(--accent); flex: none; }
+.size-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(4.25rem, 1fr)); gap: .5rem; }
+.size-btn { display: flex; flex-direction: column; align-items: center; gap: .25rem; padding: .5rem .25rem; border: 1px solid var(--border); border-radius: var(--r-md); background: var(--surface2); color: var(--text); cursor: pointer; font: inherit; }
+.size-btn small { font-size: .6875rem; color: var(--muted); }
+.size-btn.on { border-color: var(--accent); background: var(--accent-soft); }
+.size-sample { padding: .75rem 1rem; border: 1px dashed var(--border2); border-radius: var(--r-md); }
+
+/* ---- activity log search ---- */
+.log-tools { display: flex; flex-wrap: wrap; gap: .625rem; align-items: center; margin: 0 0 .75rem; }
+.log-search { position: relative; flex: 1 1 18rem; min-width: 0; max-width: 34rem; }
+.log-search > .ic { position: absolute; right: .75rem; top: 50%; transform: translateY(-50%); color: var(--muted); pointer-events: none; }
+.log-search input { width: 100%; padding-right: 2.5rem; }
+.log-tools select.input, .log-tools .cselect { min-width: 10rem; }
+
+/* ---- data quality list: no line sticking out under a folded card ---- */
+.qsec { overflow: hidden; }
+.qsec > .card-h { border-bottom-color: transparent; }
+.qsec.open > .card-h { border-bottom-color: var(--border); }
+.qsec .qitem { border-bottom: 1px solid var(--border); }
+.qsec .qitem:last-of-type { border-bottom: 0; }
+
+/* ---- text-size friendliness: wrap instead of overflow ---- */
+.page-head, .card-h, .row { flex-wrap: wrap; }
+.btn { white-space: nowrap; }
+.log-tools .cselect, .log-tools select.input { width: 12rem; flex: none; }
