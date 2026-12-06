@@ -1,20 +1,20 @@
 {
-  "version": "3.1.2",
+  "version": "3.2.0",
   "date": "2026-12-06",
-  "notes": "السجلات تتسع للنافذة دون تمرير أفقي، وزر لإخفاء الشريط الجانبي وإظهاره بحركة سلسة.",
+  "notes": "تحسينات تصميمية: شريط بحث شامل أعلى الصفحة (Ctrl+K)، كشف التاجر بعمود مبلغ واحد وشريط فلاتر واحد وقائمة ⋯، دمج الدفعة مع شرائها في صف واحد، لون أساسي ثابت، وإزالة الثيم الشتوي.",
   "windows": {
-    "url": "https://jihadth4.github.io/daftari/3.1.2/Daftari-windows.zip",
-    "sha256": "245982e420e2463e1241e7021ecd3fd25b0f2fdbadd0502f1de504a1890fdc3f",
-    "size": 4129458
+    "url": "https://jihadth4.github.io/daftari/3.2.0/Daftari-windows.zip",
+    "sha256": "063ad8776a4c2a9f06f19a17ef3d5d60091f9aa62965c8ab43305aca03e47654",
+    "size": 4126762
   },
   "android": {
-    "url": "https://jihadth4.github.io/daftari/3.1.2/Daftari.apk",
-    "sha256": "fbb7c1a896cf152644228e66cc241d29bfb291ac523ee2fa7d17f9e4a4b69860",
-    "size": 17317096,
-    "versionCode": 53
+    "url": "https://jihadth4.github.io/daftari/3.2.0/Daftari.apk",
+    "sha256": "0e7f7f7c42d4464600facb47ddfb379174ab9c95d9f01f7ca3618d8dbe0b17a5",
+    "size": 17325288,
+    "versionCode": 54
   },
   "sha256": {
-    "https://jihadth4.github.io/daftari/3.1.2/Daftari-windows.zip": "245982e420e2463e1241e7021ecd3fd25b0f2fdbadd0502f1de504a1890fdc3f",
-    "https://jihadth4.github.io/daftari/3.1.2/Daftari.apk": "fbb7c1a896cf152644228e66cc241d29bfb291ac523ee2fa7d17f9e4a4b69860"
+    "https://jihadth4.github.io/daftari/3.2.0/Daftari-windows.zip": "063ad8776a4c2a9f06f19a17ef3d5d60091f9aa62965c8ab43305aca03e47654",
+    "https://jihadth4.github.io/daftari/3.2.0/Daftari.apk": "0e7f7f7c42d4464600facb47ddfb379174ab9c95d9f01f7ca3618d8dbe0b17a5"
   }
 }
