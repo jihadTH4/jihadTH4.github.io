@@ -9,14 +9,16 @@
 @font-face { font-family: "IwaaPlex"; src: url("fonts/ibmplexsansarabic-regular.woff") format("woff"); font-weight: 300 450; font-display: swap; }
 @font-face { font-family: "IwaaPlex"; src: url("fonts/ibmplexsansarabic-medium.woff") format("woff"); font-weight: 451 600; font-display: swap; }
 @font-face { font-family: "IwaaPlex"; src: url("fonts/ibmplexsansarabic-bold.woff") format("woff"); font-weight: 601 900; font-display: swap; }
+@font-face { font-family: "IwaaKufi"; src: url("fonts/notokufi.woff") format("woff"); font-weight: 100 900; font-display: swap; }
 @font-face { font-family: "IwaaNaskh"; src: url("fonts/naskh.woff") format("woff"); font-weight: 400 700; font-display: swap; size-adjust: 106%; }
 @font-face { font-family: "IwaaAmiri"; src: url("fonts/amiri-regular.woff") format("woff"); font-weight: 300 550; font-display: swap; size-adjust: 112%; }
 @font-face { font-family: "IwaaAmiri"; src: url("fonts/amiri-bold.woff") format("woff"); font-weight: 551 900; font-display: swap; size-adjust: 112%; }
 
-:root, :root[data-font="cairo"] { --font: "IwaaCairo", "Segoe UI", Tahoma, "DejaVu Sans", system-ui, sans-serif; --font-num: "IwaaCairo", "Segoe UI", Tahoma, system-ui, sans-serif; }
+:root[data-font="cairo"] { --font: "IwaaCairo", "Segoe UI", Tahoma, "DejaVu Sans", system-ui, sans-serif; --font-num: "IwaaCairo", "Segoe UI", Tahoma, system-ui, sans-serif; }
 :root[data-font="tajawal"] { --font: "IwaaTajawal", "Segoe UI", Tahoma, system-ui, sans-serif; --font-num: "IwaaTajawal", "Segoe UI", Tahoma, system-ui, sans-serif; }
 :root[data-font="almarai"] { --font: "IwaaAlmarai", "Segoe UI", Tahoma, system-ui, sans-serif; --font-num: "IwaaAlmarai", "Segoe UI", Tahoma, system-ui, sans-serif; }
 :root[data-font="plex"] { --font: "IwaaPlex", "Segoe UI", Tahoma, system-ui, sans-serif; --font-num: "IwaaPlex", "Segoe UI", Tahoma, system-ui, sans-serif; }
+:root, :root[data-font="kufi"] { --font: "IwaaKufi", "Segoe UI", Tahoma, system-ui, sans-serif; --font-num: "IwaaKufi", "Segoe UI", Tahoma, system-ui, sans-serif; }
 :root[data-font="naskh"] { --font: "IwaaNaskh", "Traditional Arabic", Tahoma, serif; --font-num: "IwaaNaskh", "Traditional Arabic", Tahoma, serif; }
 :root[data-font="amiri"] { --font: "IwaaAmiri", "Traditional Arabic", Tahoma, serif; --font-num: "IwaaAmiri", "Traditional Arabic", Tahoma, serif; }
 :root[data-font="system"] { --font: "Segoe UI", "Dubai", Tahoma, "Noto Sans Arabic UI", system-ui, sans-serif; --font-num: "Segoe UI", Tahoma, system-ui, sans-serif; }
