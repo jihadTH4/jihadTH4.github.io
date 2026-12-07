@@ -1,20 +1,20 @@
 {
-  "version": "3.3.0",
+  "version": "3.3.1",
   "date": "2026-12-07",
-  "notes": "تجهيز التطبيق لمتطلبات Google Play: رفع إصدار الهدف إلى أندرويد 16 مع ضبط هوامش الشاشة، وفصل نسخة المتجر عن التحديث الذاتي، وإزالة ذكر نوع التشفير من الواجهة.",
+  "notes": "إصلاح بطاقة المظهر في الإعدادات التي لم تكن تظهر في 3.3.0.",
   "windows": {
-    "url": "https://jihadth4.github.io/daftari/3.3.0/Daftari-windows.zip",
-    "sha256": "d5db3051f94562b50553aef37a57bbad9d973700ad0e981126a7076b30048ce8",
-    "size": 4127402
+    "url": "https://jihadth4.github.io/daftari/3.3.1/Daftari-windows.zip",
+    "sha256": "d5c891b485a2908ea0481066e7e24b8dea62ebdabcbe2c3b3551c878334d1c43",
+    "size": 4127409
   },
   "android": {
-    "url": "https://jihadth4.github.io/daftari/3.3.0/Daftari.apk",
-    "sha256": "18c745c6689acfa3b7c0fdb337a85f82b6dbebef54953b8f62a0dcd72cd10a14",
+    "url": "https://jihadth4.github.io/daftari/3.3.1/Daftari.apk",
+    "sha256": "77d234312a97bc89bc705c363fc56f916e3d888cd1c856906b076199c721c664",
     "size": 17313000,
-    "versionCode": 55
+    "versionCode": 56
   },
   "sha256": {
-    "https://jihadth4.github.io/daftari/3.3.0/Daftari-windows.zip": "d5db3051f94562b50553aef37a57bbad9d973700ad0e981126a7076b30048ce8",
-    "https://jihadth4.github.io/daftari/3.3.0/Daftari.apk": "18c745c6689acfa3b7c0fdb337a85f82b6dbebef54953b8f62a0dcd72cd10a14"
+    "https://jihadth4.github.io/daftari/3.3.1/Daftari-windows.zip": "d5c891b485a2908ea0481066e7e24b8dea62ebdabcbe2c3b3551c878334d1c43",
+    "https://jihadth4.github.io/daftari/3.3.1/Daftari.apk": "77d234312a97bc89bc705c363fc56f916e3d888cd1c856906b076199c721c664"
   }
 }
