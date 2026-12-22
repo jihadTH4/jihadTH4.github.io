@@ -1,0 +1,20 @@
+{
+  "version": "4.0.0",
+  "date": "2026-12-22",
+  "notes": "تحديث الشتاء. ملخص الإنفاق الأسبوعي والشهري، ترتيب البطاقات، حاسبة المبلغ، إخفاء الأرقام، ونسخ احتياطية تشمل المرفقات. الانتقال من الإصدار 3 يدوي. مزامنة Drive غير مفعّلة لهذا الإصدار.",
+  "windows": {
+    "url": "https://jihadth4.github.io/daftari/4.0.0/Daftari-windows.zip",
+    "sha256": "185bd9b2f5849466780d95eb7b2447865d865cab8c2bfedf2b01fb55d544488b",
+    "size": 4950990
+  },
+  "android": {
+    "url": "https://jihadth4.github.io/daftari/4.0.0/Daftari.apk",
+    "sha256": "fe44224d12663023327c3d4408f3baa3cd793283425b287b9c1ae8bc86a9932d",
+    "size": 18143070,
+    "versionCode": 62
+  },
+  "sha256": {
+    "https://jihadth4.github.io/daftari/4.0.0/Daftari-windows.zip": "185bd9b2f5849466780d95eb7b2447865d865cab8c2bfedf2b01fb55d544488b",
+    "https://jihadth4.github.io/daftari/4.0.0/Daftari.apk": "fe44224d12663023327c3d4408f3baa3cd793283425b287b9c1ae8bc86a9932d"
+  }
+}
