@@ -1,0 +1,20 @@
+{
+  "version": "4.0.2",
+  "date": "2026-12-22",
+  "notes": "أُعيدت شعارات طرق الدفع الناقصة في نسخة ويندوز. صار المساعد يفهم التصنيفات وطرق الدفع والميزانيات والبحث في الأقسام، ويسألك عند عدم فهم جزء من السؤال بدل عرض رقم لا يخصه. الأرصدة والبيانات لا تتغير.",
+  "windows": {
+    "url": "https://jihadth4.github.io/daftari/4.0.2/Daftari-windows.zip",
+    "sha256": "f28648ac6c4762e13c8d30e9c33e94e2922ccf6e65629ce848c12f8ac13e617b",
+    "size": 4970326
+  },
+  "android": {
+    "url": "https://jihadth4.github.io/daftari/4.0.2/Daftari.apk",
+    "sha256": "bbf809d92608c2877dea4ab475f56e8ffda789d481c2b7e75ac033e2e5931653",
+    "size": 18167942,
+    "versionCode": 67
+  },
+  "sha256": {
+    "https://jihadth4.github.io/daftari/4.0.2/Daftari-windows.zip": "f28648ac6c4762e13c8d30e9c33e94e2922ccf6e65629ce848c12f8ac13e617b",
+    "https://jihadth4.github.io/daftari/4.0.2/Daftari.apk": "bbf809d92608c2877dea4ab475f56e8ffda789d481c2b7e75ac033e2e5931653"
+  }
+}
