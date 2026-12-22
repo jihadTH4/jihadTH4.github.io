@@ -1,0 +1,52 @@
+name: Publish verified Daftari 4.0.1
+on:
+  push:
+    branches: [publish-daftari-401-staging]
+    paths: ['.daftari-staging/ready']
+permissions:
+  contents: write
+concurrency:
+  group: daftari-production
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verify and publish signed files
+        run: |
+          set -euo pipefail
+          export STAGE="$RUNNER_TEMP/daftari-release"
+          mkdir -p "$STAGE"
+          node <<'NODE'
+          const fs=require('fs'), crypto=require('crypto'), path=require('path');
+          const root='.daftari-staging', out=process.env.STAGE;
+          for (const name of ['Daftari-windows.zip','Daftari.apk','version.json','version.sig']) {
+            const parts=fs.readdirSync(root).filter(x=>x.startsWith(name+'.part')).sort();
+            if(!parts.length) throw Error('Missing '+name);
+            fs.writeFileSync(path.join(out,name),Buffer.concat(parts.map(x=>fs.readFileSync(path.join(root,x)))));
+          }
+          const body=fs.readFileSync(path.join(out,'version.json'));
+          const pub=crypto.createPublicKey({key:Buffer.concat([Buffer.from('302a300506032b6570032100','hex'),Buffer.from('JrW3TFShHsz8IJPo7tOO35JhoT1wsGpkpbCMFtTmnG8=','base64')]),format:'der',type:'spki'});
+          if(!crypto.verify(null,body,pub,Buffer.from(fs.readFileSync(path.join(out,'version.sig'),'utf8').trim(),'base64'))) throw Error('Invalid signature');
+          const m=JSON.parse(body);
+          if(m.version!=='4.0.1') throw Error('Unexpected version');
+          for(const [key,name] of [['windows','Daftari-windows.zip'],['android','Daftari.apk']]) {
+            const b=fs.readFileSync(path.join(out,name));
+            if(m[key].url.toLowerCase()!==('https://jihadth4.github.io/daftari/4.0.1/'+name).toLowerCase() || b.length!==m[key].size || crypto.createHash('sha256').update(b).digest('hex')!==m[key].sha256) throw Error('Invalid '+name);
+          }
+          NODE
+          git fetch origin main
+          git checkout -B publish-main origin/main
+          node -e "const v=require('./daftari/v4/version.json').version;if(v!=='4.0.0')throw Error('Unexpected live version '+v)"
+          test ! -e daftari/4.0.1
+          mkdir daftari/4.0.1
+          cp "$STAGE/Daftari-windows.zip" "$STAGE/Daftari.apk" daftari/4.0.1/
+          cp "$STAGE/version.json" "$STAGE/version.sig" daftari/v4/
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add -f daftari/4.0.1 daftari/v4/version.json daftari/v4/version.sig
+          git commit -m "Publish Daftari 4.0.1"
+          git push origin HEAD:main
