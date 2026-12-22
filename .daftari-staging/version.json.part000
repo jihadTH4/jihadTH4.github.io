@@ -1,0 +1,20 @@
+{
+  "version": "4.0.1",
+  "date": "2026-12-22",
+  "notes": "اسأل دفتري بالعربية أو الإنجليزية عن دخلك ومصاريفك، وقارن الفترات وجرّب محاكاة التوفير. أضفنا حركات سلسة للبطاقات والرسوم وخيار مراجعة الحركات قبل حفظها. يعمل المساعد محليًا. مزامنة Google Drive غير مفعّلة.",
+  "windows": {
+    "url": "https://jihadth4.github.io/daftari/4.0.1/Daftari-windows.zip",
+    "sha256": "8fc10679c357e07d82a3f028d0b144cdb84f42a4a4ba5b4f765aa5548d980ef4",
+    "size": 4958259
+  },
+  "android": {
+    "url": "https://jihadth4.github.io/daftari/4.0.1/Daftari.apk",
+    "sha256": "132b2841b2e593d798bbf044c6b3e0914d412a47e29a7afdf30e7b8913fb3368",
+    "size": 18151483,
+    "versionCode": 66
+  },
+  "sha256": {
+    "https://jihadth4.github.io/daftari/4.0.1/Daftari-windows.zip": "8fc10679c357e07d82a3f028d0b144cdb84f42a4a4ba5b4f765aa5548d980ef4",
+    "https://jihadth4.github.io/daftari/4.0.1/Daftari.apk": "132b2841b2e593d798bbf044c6b3e0914d412a47e29a7afdf30e7b8913fb3368"
+  }
+}
