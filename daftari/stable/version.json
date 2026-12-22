@@ -1,20 +1,20 @@
 {
-  "version": "4.0.2",
+  "version": "4.1.0",
   "date": "2026-12-22",
-  "notes": "أُعيدت شعارات طرق الدفع الناقصة في نسخة ويندوز. صار المساعد يفهم التصنيفات وطرق الدفع والميزانيات والبحث في الأقسام، ويسألك عند عدم فهم جزء من السؤال بدل عرض رقم لا يخصه. الأرصدة والبيانات لا تتغير.",
+  "notes": "عاد تصميم دفتري الأصلي: ألوانه البنفسجية الهادئة وبطاقاته المتوازنة وحركاته اللطيفة. بقي إخفاء المبالغ والحاسبة والمساعد بشكل يناسب التصميم. دفترك وأرصدتك كما هي.",
   "windows": {
-    "url": "https://jihadth4.github.io/daftari/4.0.2/Daftari-windows.zip",
-    "sha256": "f28648ac6c4762e13c8d30e9c33e94e2922ccf6e65629ce848c12f8ac13e617b",
-    "size": 4970326
+    "url": "https://jihadth4.github.io/daftari/4.1.0/Daftari-windows.zip",
+    "sha256": "911a311a2c3a6c835e8f9fa0c91ff6e624e84ad5c7e28676b5865529429c2445",
+    "size": 4182764
   },
   "android": {
-    "url": "https://jihadth4.github.io/daftari/4.0.2/Daftari.apk",
-    "sha256": "bbf809d92608c2877dea4ab475f56e8ffda789d481c2b7e75ac033e2e5931653",
-    "size": 18167942,
-    "versionCode": 67
+    "url": "https://jihadth4.github.io/daftari/4.1.0/Daftari.apk",
+    "sha256": "515c45067e96de89f7b6cb1c541e42ee6c6f55e17deb98c184059ba79671b85d",
+    "size": 17366732,
+    "versionCode": 68
   },
   "sha256": {
-    "https://jihadth4.github.io/daftari/4.0.2/Daftari-windows.zip": "f28648ac6c4762e13c8d30e9c33e94e2922ccf6e65629ce848c12f8ac13e617b",
-    "https://jihadth4.github.io/daftari/4.0.2/Daftari.apk": "bbf809d92608c2877dea4ab475f56e8ffda789d481c2b7e75ac033e2e5931653"
+    "https://jihadth4.github.io/daftari/4.1.0/Daftari-windows.zip": "911a311a2c3a6c835e8f9fa0c91ff6e624e84ad5c7e28676b5865529429c2445",
+    "https://jihadth4.github.io/daftari/4.1.0/Daftari.apk": "515c45067e96de89f7b6cb1c541e42ee6c6f55e17deb98c184059ba79671b85d"
   }
 }
