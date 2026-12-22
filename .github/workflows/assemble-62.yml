@@ -1,0 +1,27 @@
+name: Verify and assemble Daftari 4.0.0
+on:
+  push:
+    branches: [daftari-stage-62]
+permissions:
+  contents: write
+jobs:
+  join:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 2
+      - name: Assemble a signed APK on a separate branch
+        run: |
+          set -euo pipefail
+          cat _stage62/part* > "$RUNNER_TEMP/Daftari.apk"
+          echo "fe44224d12663023327c3d4408f3baa3cd793283425b287b9c1ae8bc86a9932d  $RUNNER_TEMP/Daftari.apk" | sha256sum -c -
+          BT=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          "$BT/apksigner" verify --print-certs "$RUNNER_TEMP/Daftari.apk" > "$RUNNER_TEMP/cert"
+          grep -F '8ed74034498bff57e9da125c0cbec327b455333e384fab0e5bc484479291bcb6' "$RUNNER_TEMP/cert"
+          git switch --detach "$GITHUB_SHA^"
+          mkdir -p daftari/4.0.0
+          cp "$RUNNER_TEMP/Daftari.apk" daftari/4.0.0/
+          git add -f daftari/4.0.0/Daftari.apk
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Verify signed Daftari 4 APK build 62"
+          git push origin HEAD:refs/heads/daftari-ready-62
