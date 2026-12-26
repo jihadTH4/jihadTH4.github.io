@@ -35,3 +35,22 @@ a.rv-item:hover { border-color: var(--border2); background: var(--surface2); }
 .opt.dim { opacity: 0.55; }
 .card.keepc { border-color: var(--ok); }
 .card.dropc { border-color: var(--warn); }
+
+/* 5.1: foldable sidebar groups, the always-visible foot, export in the top bar */
+.nav-title .nav-fold { flex: 1; gap: 0.375rem; align-items: center; font: inherit; text-align: right; padding: 0.25rem 0; }
+.nav-title .nav-fold:hover { background: none; }
+.nav-title .nav-fold:focus-visible { outline: none; box-shadow: var(--ring); }
+.nav-title .nav-fold .ic { width: 0.875rem; height: 0.875rem; }
+.nav-foot { display: flex; gap: 0.25rem; padding: 0.375rem 0.625rem; border-top: 1px solid var(--border); flex: none; position: relative; z-index: 1; }
+.nav-foot .nav-item { flex: 1 1 0; flex-direction: column; gap: 0.1875rem; padding: 0.4375rem 0.125rem; min-width: 0; }
+.nav-foot .nav-item .lbl { flex: none; font-size: 0.6875rem; max-width: 100%; }
+.nav-foot .nav-item.active::before { display: none; }
+body.side-collapsed .sidebar .nav-foot { flex-direction: column; }
+body.side-collapsed .sidebar .nav-foot .nav-item { flex: none; flex-direction: row; padding: 0.5625rem 1.0625rem; }
+@media (max-width: 1180px) { .export-btn > span:not(.ic), .topbar .undo-btn > span:not(.ic) { display: none; } }
+@media (max-width: 1000px) { .topbar .top-theme { display: none; } }
+/* the registry has the most columns: tighter cells keep the last one in view */
+.tbl-persons .tbl th, .tbl-persons .tbl td { padding-inline: 0.5rem; }
+.tbl-persons .tbl th { white-space: normal; }
+.tbl-persons .tbl td.head-col { max-width: 8.75rem; }
+@media (max-width: 480px) { .topbar .btn[title="لون البرنامج"] { display: none; } } /* also in the settings */
