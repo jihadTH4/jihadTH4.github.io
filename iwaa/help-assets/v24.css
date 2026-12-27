@@ -69,3 +69,11 @@ body.side-collapsed .sidebar .nav-foot .nav-item { flex: none; flex-direction: r
 @media (max-width: 1000px) { .hero2.slim .orn-row { display: none; } }
 /* phones: the search box gets its own line instead of a sliver between buttons */
 @media (max-width: 480px) { .topbar { flex-wrap: wrap; height: auto; padding-block: 0.375rem; } .topbar .gsearch { order: 9; flex: 1 0 100%; max-width: none; } .topbar .menu-btn { margin-inline-end: auto; } }
+/* aid register (5.3) */
+.aid-prog, .aid-sum { display: flex; align-items: center; gap: 0.625rem; }
+.aid-prog .bar-track { flex: 0 0 7rem; }
+.aid-sum { margin-bottom: 0.875rem; }
+.aid-sum .bar-track { flex: 1; max-width: 24rem; }
+.aid-do .row { flex-wrap: nowrap; }
+tr.aid-done td:not(.aid-do) { opacity: .65; }
+.aid-found .row { padding: 0.25rem 0; }
