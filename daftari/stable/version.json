@@ -1,20 +1,20 @@
 {
-  "version": "4.1.0",
-  "date": "2026-12-22",
-  "notes": "عاد تصميم دفتري الأصلي: ألوانه البنفسجية الهادئة وبطاقاته المتوازنة وحركاته اللطيفة. بقي إخفاء المبالغ والحاسبة والمساعد بشكل يناسب التصميم. دفترك وأرصدتك كما هي.",
+  "version": "4.2.0",
+  "date": "2026-12-27",
+  "notes": "الدفعة العامة على حساب التاجر صارت تسدد أقدم المشتريات أولاً، فتظهر «مدفوعة» في كل السجلات والكشوف، ويشمل ذلك ما سجلته سابقاً. جديد: استيراد المشتريات من ملف Excel مع مراجعة قبل الحفظ ومنع التكرار. وإصلاح: نقل عملية شراء إلى تاجر آخر لم يعد ينقل معها دفعة التاجر الأول. دفترك وأرصدتك كما هي.",
   "windows": {
-    "url": "https://jihadth4.github.io/daftari/4.1.0/Daftari-windows.zip",
-    "sha256": "911a311a2c3a6c835e8f9fa0c91ff6e624e84ad5c7e28676b5865529429c2445",
-    "size": 4182764
+    "url": "https://jihadth4.github.io/daftari/4.2.0/Daftari-windows.zip",
+    "sha256": "2eac7808c5bf7f79aa8fb3ffe2edbfed0215e09255e8ce039d534cd19f277d7e",
+    "size": 4234895
   },
   "android": {
-    "url": "https://jihadth4.github.io/daftari/4.1.0/Daftari.apk",
-    "sha256": "515c45067e96de89f7b6cb1c541e42ee6c6f55e17deb98c184059ba79671b85d",
-    "size": 17366732,
-    "versionCode": 68
+    "url": "https://jihadth4.github.io/daftari/4.2.0/Daftari.apk",
+    "sha256": "57746b62215423175bf7a13378092cb35c8642132da5199d4f714bb3e9e256f8",
+    "size": 17587982,
+    "versionCode": 69
   },
   "sha256": {
-    "https://jihadth4.github.io/daftari/4.1.0/Daftari-windows.zip": "911a311a2c3a6c835e8f9fa0c91ff6e624e84ad5c7e28676b5865529429c2445",
-    "https://jihadth4.github.io/daftari/4.1.0/Daftari.apk": "515c45067e96de89f7b6cb1c541e42ee6c6f55e17deb98c184059ba79671b85d"
+    "https://jihadth4.github.io/daftari/4.2.0/Daftari-windows.zip": "2eac7808c5bf7f79aa8fb3ffe2edbfed0215e09255e8ce039d534cd19f277d7e",
+    "https://jihadth4.github.io/daftari/4.2.0/Daftari.apk": "57746b62215423175bf7a13378092cb35c8642132da5199d4f714bb3e9e256f8"
   }
 }
